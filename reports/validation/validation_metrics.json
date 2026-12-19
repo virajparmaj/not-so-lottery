@@ -1,0 +1,763 @@
+{
+  "data_dir": "data/processed",
+  "table_row_counts": {
+    "prevailing_wages": 4610787,
+    "lca_cases": 1039920,
+    "occupational_wages": 413527,
+    "occupations": 1145,
+    "geography_crosswalk": 26505
+  },
+  "prevailing_wages_by_series": [
+    {
+      "wage_series": "2021-22",
+      "industry_collection": "acwia_higher_ed",
+      "soc_taxonomy": "2010_SOC",
+      "rows": 307008,
+      "hourly_rows": 269165,
+      "annual_rows": 27716,
+      "high_wage_rows": 0,
+      "all_null_wage_rows": 10127,
+      "neg_wage_rows": 0
+    },
+    {
+      "wage_series": "2021-22",
+      "industry_collection": "all_industries",
+      "soc_taxonomy": "2010_SOC",
+      "rows": 437593,
+      "hourly_rows": 405569,
+      "annual_rows": 31447,
+      "high_wage_rows": 0,
+      "all_null_wage_rows": 577,
+      "neg_wage_rows": 0
+    },
+    {
+      "wage_series": "2022-23",
+      "industry_collection": "acwia_higher_ed",
+      "soc_taxonomy": "2018_SOC",
+      "rows": 322998,
+      "hourly_rows": 278759,
+      "annual_rows": 28782,
+      "high_wage_rows": 0,
+      "all_null_wage_rows": 15457,
+      "neg_wage_rows": 0
+    },
+    {
+      "wage_series": "2022-23",
+      "industry_collection": "all_industries",
+      "soc_taxonomy": "2018_SOC",
+      "rows": 451984,
+      "hourly_rows": 418232,
+      "annual_rows": 33046,
+      "high_wage_rows": 0,
+      "all_null_wage_rows": 706,
+      "neg_wage_rows": 0
+    },
+    {
+      "wage_series": "2023-24",
+      "industry_collection": "acwia_higher_ed",
+      "soc_taxonomy": "2018_SOC",
+      "rows": 322998,
+      "hourly_rows": 277175,
+      "annual_rows": 28782,
+      "high_wage_rows": 525,
+      "all_null_wage_rows": 17041,
+      "neg_wage_rows": 0
+    },
+    {
+      "wage_series": "2023-24",
+      "industry_collection": "all_industries",
+      "soc_taxonomy": "2018_SOC",
+      "rows": 451984,
+      "hourly_rows": 417849,
+      "annual_rows": 33046,
+      "high_wage_rows": 5899,
+      "all_null_wage_rows": 1089,
+      "neg_wage_rows": 0
+    },
+    {
+      "wage_series": "2024-25",
+      "industry_collection": "acwia_higher_ed",
+      "soc_taxonomy": "2018_SOC",
+      "rows": 322998,
+      "hourly_rows": 276619,
+      "annual_rows": 28782,
+      "high_wage_rows": 404,
+      "all_null_wage_rows": 17597,
+      "neg_wage_rows": 0
+    },
+    {
+      "wage_series": "2024-25",
+      "industry_collection": "all_industries",
+      "soc_taxonomy": "2018_SOC",
+      "rows": 451984,
+      "hourly_rows": 417993,
+      "annual_rows": 33046,
+      "high_wage_rows": 5594,
+      "all_null_wage_rows": 945,
+      "neg_wage_rows": 0
+    },
+    {
+      "wage_series": "2025-26",
+      "industry_collection": "acwia_higher_ed",
+      "soc_taxonomy": "2018_SOC",
+      "rows": 321180,
+      "hourly_rows": 275591,
+      "annual_rows": 28620,
+      "high_wage_rows": 392,
+      "all_null_wage_rows": 16969,
+      "neg_wage_rows": 0
+    },
+    {
+      "wage_series": "2025-26",
+      "industry_collection": "all_industries",
+      "soc_taxonomy": "2018_SOC",
+      "rows": 449440,
+      "hourly_rows": 415544,
+      "annual_rows": 32860,
+      "high_wage_rows": 5829,
+      "all_null_wage_rows": 1036,
+      "neg_wage_rows": 0
+    },
+    {
+      "wage_series": "2026-27",
+      "industry_collection": "acwia_higher_ed",
+      "soc_taxonomy": "2018_SOC",
+      "rows": 321180,
+      "hourly_rows": 272842,
+      "annual_rows": 28620,
+      "high_wage_rows": 1651,
+      "all_null_wage_rows": 19718,
+      "neg_wage_rows": 0
+    },
+    {
+      "wage_series": "2026-27",
+      "industry_collection": "all_industries",
+      "soc_taxonomy": "2018_SOC",
+      "rows": 449440,
+      "hourly_rows": 415351,
+      "annual_rows": 32330,
+      "high_wage_rows": 5866,
+      "all_null_wage_rows": 1759,
+      "neg_wage_rows": 0
+    }
+  ],
+  "prevailing_wages_duplicate_natural_keys": 0,
+  "pw_to_geo_match": {
+    "total": 4610787,
+    "matched": 4610787,
+    "rate_pct": 100.0
+  },
+  "pw_to_occ_match": {
+    "total": 4610787,
+    "matched": 4584197,
+    "rate_pct": 99.423
+  },
+  "geo_2026_27_to_oews_2025_areas": {
+    "total_areas": 530,
+    "matched_areas": 513,
+    "rate_pct": 96.792
+  },
+  "lca_by_file": [
+    {
+      "fy": 2022,
+      "quarter": "Q4",
+      "source_file": "data/raw/lca/fy2022/LCA_Disclosure_Data_FY2022_Q4.xlsx",
+      "rows": 118645,
+      "unique_cases": 118645,
+      "min_decision_date": "2022-07-01",
+      "max_decision_date": "2022-09-30",
+      "null_decision_date": 0,
+      "null_received_date": 0,
+      "null_begin_date": 0,
+      "null_worksite_county": 1,
+      "h1b_rows": 115008
+    },
+    {
+      "fy": 2023,
+      "quarter": "Q4",
+      "source_file": "data/raw/lca/fy2023/LCA_Disclosure_Data_FY2023_Q4.xlsx",
+      "rows": 127939,
+      "unique_cases": 127939,
+      "min_decision_date": "2023-07-01",
+      "max_decision_date": "2023-09-30",
+      "null_decision_date": 0,
+      "null_received_date": 0,
+      "null_begin_date": 0,
+      "null_worksite_county": 0,
+      "h1b_rows": 124376
+    },
+    {
+      "fy": 2024,
+      "quarter": "Q4",
+      "source_file": "data/raw/lca/fy2024/LCA_Disclosure_Data_FY2024_Q4.xlsx",
+      "rows": 120897,
+      "unique_cases": 120897,
+      "min_decision_date": "2024-07-01",
+      "max_decision_date": "2024-09-30",
+      "null_decision_date": 0,
+      "null_received_date": 0,
+      "null_begin_date": 0,
+      "null_worksite_county": 0,
+      "h1b_rows": 117339
+    },
+    {
+      "fy": 2025,
+      "quarter": "Q4",
+      "source_file": "data/raw/lca/fy2025/LCA_Disclosure_Data_FY2025_Q4.xlsx",
+      "rows": 118580,
+      "unique_cases": 118580,
+      "min_decision_date": "2025-07-01",
+      "max_decision_date": "2025-09-30",
+      "null_decision_date": 0,
+      "null_received_date": 0,
+      "null_begin_date": 0,
+      "null_worksite_county": 98769,
+      "h1b_rows": 114826
+    },
+    {
+      "fy": 2026,
+      "quarter": "Q1",
+      "source_file": "data/raw/lca/fy2026/LCA_Disclosure_Data_FY2026_Q1.xlsx",
+      "rows": 82477,
+      "unique_cases": 82477,
+      "min_decision_date": "2025-10-01",
+      "max_decision_date": "2025-12-31",
+      "null_decision_date": 0,
+      "null_received_date": 0,
+      "null_begin_date": 0,
+      "null_worksite_county": 0,
+      "h1b_rows": 79253
+    },
+    {
+      "fy": 2026,
+      "quarter": "Q2",
+      "source_file": "data/raw/lca/fy2026/LCA_Disclosure_Data_FY2026_Q2.xlsx",
+      "rows": 121912,
+      "unique_cases": 121912,
+      "min_decision_date": "2026-01-01",
+      "max_decision_date": "2026-03-31",
+      "null_decision_date": 0,
+      "null_received_date": 0,
+      "null_begin_date": 0,
+      "null_worksite_county": 0,
+      "h1b_rows": 118365
+    },
+    {
+      "fy": 2026,
+      "quarter": "Q3",
+      "source_file": "data/raw/lca/fy2026/LCA_Disclosure_Data_FY2026_Q3.xlsx",
+      "rows": 230263,
+      "unique_cases": 230263,
+      "min_decision_date": "2026-04-01",
+      "max_decision_date": "2026-06-30",
+      "null_decision_date": 0,
+      "null_received_date": 0,
+      "null_begin_date": 0,
+      "null_worksite_county": 0,
+      "h1b_rows": 226600
+    },
+    {
+      "fy": 2026,
+      "quarter": "Q4",
+      "source_file": "data/raw/lca/fy2026/LCA_Disclosure_Data_FY2026_Q4.xlsx",
+      "rows": 119207,
+      "unique_cases": 119207,
+      "min_decision_date": "2026-07-01",
+      "max_decision_date": "2026-09-30",
+      "null_decision_date": 0,
+      "null_received_date": 0,
+      "null_begin_date": 0,
+      "null_worksite_county": 0,
+      "h1b_rows": 115452
+    }
+  ],
+  "lca_fy2026_quarter_case_overlap": {
+    "Q1_vs_Q2": 0,
+    "Q1_vs_Q3": 0,
+    "Q1_vs_Q4": 0,
+    "Q2_vs_Q3": 0,
+    "Q2_vs_Q4": 0,
+    "Q3_vs_Q4": 0
+  },
+  "lca_dedup_summary": {
+    "total_rows": 1039920,
+    "unique_case_numbers": 1031219,
+    "latest_rows": 1031219,
+    "non_latest_rows": 8701,
+    "duplicate_content_rows": 0,
+    "cases_spanning_multiple_fys": 8701
+  },
+  "lca_visa_classes": [
+    {
+      "visa_class": "H-1B",
+      "rows": 1011219
+    },
+    {
+      "visa_class": "E-3 Australian",
+      "rows": 21064
+    },
+    {
+      "visa_class": "H-1B1 Chile",
+      "rows": 4536
+    },
+    {
+      "visa_class": "H-1B1 Singapore",
+      "rows": 3101
+    }
+  ],
+  "lca_case_statuses": [
+    {
+      "case_status": "CERTIFIED",
+      "rows": 943148
+    },
+    {
+      "case_status": "CERTIFIED - WITHDRAWN",
+      "rows": 73996
+    },
+    {
+      "case_status": "WITHDRAWN",
+      "rows": 17237
+    },
+    {
+      "case_status": "DENIED",
+      "rows": 5539
+    }
+  ],
+  "lca_quality_counts": {
+    "null_wage_from": 0,
+    "non_positive_wage_from": 0,
+    "null_wage_unit": 0,
+    "unrecognized_wage_unit": 0,
+    "suspect_wage_from": 1021,
+    "suspect_wage_to": 464,
+    "null_prevailing_wage": 0,
+    "non_positive_prevailing_wage": 0,
+    "suspect_prevailing_wage": 82,
+    "null_reported_pw_wage_level": 88094,
+    "unparsed_or_null_soc_code": 90,
+    "null_employer_name": 0,
+    "null_worksite_county": 98770,
+    "null_worksite_state": 0,
+    "multi_worksite_applications": 428220
+  },
+  "lca_unrecognized_wage_units": [],
+  "lca_suspect_wage_samples": [
+    {
+      "case_number": "I-200-26097-767658",
+      "fy": 2026,
+      "job_title": "Lead Scientist",
+      "wage_from": 666667.0,
+      "wage_unit": "Month",
+      "pw": 20864.09,
+      "pw_unit": "Month"
+    },
+    {
+      "case_number": "I-200-25191-165663",
+      "fy": 2025,
+      "job_title": "Associate Professor of Clinical",
+      "wage_from": 650000.0,
+      "wage_unit": "Bi-Weekly",
+      "pw": 115128.0,
+      "pw_unit": "Year"
+    },
+    {
+      "case_number": "I-200-25352-495106",
+      "fy": 2026,
+      "job_title": "Associate Professor",
+      "wage_from": 575000.0,
+      "wage_unit": "Week",
+      "pw": 210475.0,
+      "pw_unit": "Year"
+    },
+    {
+      "case_number": "I-200-25183-147691",
+      "fy": 2025,
+      "job_title": "Physician",
+      "wage_from": 481121.0,
+      "wage_unit": "Hour",
+      "pw": 239200.0,
+      "pw_unit": "Year"
+    },
+    {
+      "case_number": "I-200-25233-259480",
+      "fy": 2025,
+      "job_title": "Interventional Cardiologist",
+      "wage_from": 450000.0,
+      "wage_unit": "Week",
+      "pw": 239200.0,
+      "pw_unit": "Year"
+    },
+    {
+      "case_number": "I-203-24192-187176",
+      "fy": 2024,
+      "job_title": "Vice President, Capital & Partner Solutions",
+      "wage_from": 450000.0,
+      "wage_unit": "Hour",
+      "pw": 292427.0,
+      "pw_unit": "Year"
+    },
+    {
+      "case_number": "I-203-25340-462958",
+      "fy": 2026,
+      "job_title": "PRESIDENT & CEO VOITH HYDRO NA",
+      "wage_from": 440000.0,
+      "wage_unit": "Week",
+      "pw": 317741.0,
+      "pw_unit": "Year"
+    },
+    {
+      "case_number": "I-200-26002-528686",
+      "fy": 2026,
+      "job_title": "Critical Care Physician",
+      "wage_from": 425000.0,
+      "wage_unit": "Month",
+      "pw": 112320.0,
+      "pw_unit": "Year"
+    }
+  ],
+  "lca_latest_to_occ_match": {
+    "total": 1031219,
+    "matched": 1029716,
+    "rate_pct": 99.854
+  },
+  "lca_latest_to_geo_and_pw_match": {
+    "total": 1031219,
+    "matched_county_to_area": 931511,
+    "county_match_rate_pct": 90.331,
+    "matched_area_soc_to_pw": 912194,
+    "pw_match_rate_pct": 88.458
+  },
+  "lca_latest_excl_fy2025_geo_and_pw_match": {
+    "total": 915190,
+    "matched_county_to_area": 913054,
+    "county_match_rate_pct": 99.767,
+    "matched_area_soc_to_pw": 894018,
+    "pw_match_rate_pct": 97.687
+  },
+  "top_unmatched_lca_counties": [
+    {
+      "state": "CA",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 17111
+    },
+    {
+      "state": "TX",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 15856
+    },
+    {
+      "state": "NY",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 7710
+    },
+    {
+      "state": "WA",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 6064
+    },
+    {
+      "state": "NJ",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 4840
+    },
+    {
+      "state": "NC",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 3998
+    },
+    {
+      "state": "IL",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 3837
+    },
+    {
+      "state": "GA",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 3597
+    },
+    {
+      "state": "FL",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 3311
+    },
+    {
+      "state": "MA",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 3147
+    },
+    {
+      "state": "VA",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 2591
+    },
+    {
+      "state": "PA",
+      "county": null,
+      "wage_year": "2025-26",
+      "rows": 2451
+    }
+  ],
+  "top_unmatched_nonnull_lca_counties": [
+    {
+      "state": "MA",
+      "county": "BOSTON CITY",
+      "wage_year": "2025-26",
+      "rows": 568
+    },
+    {
+      "state": "MA",
+      "county": "CAMBRIDGE CITY",
+      "wage_year": "2025-26",
+      "rows": 325
+    },
+    {
+      "state": "FL",
+      "county": "MIAMI-DADE  (OLD DEF)",
+      "wage_year": "2023-24",
+      "rows": 139
+    },
+    {
+      "state": "CT",
+      "county": "NEW HAVEN CITY",
+      "wage_year": "2025-26",
+      "rows": 133
+    },
+    {
+      "state": "FL",
+      "county": "MIAMI-DADE  (OLD DEF)",
+      "wage_year": "2022-23",
+      "rows": 114
+    },
+    {
+      "state": "CT",
+      "county": "FAIRFIELD",
+      "wage_year": "2026-27",
+      "rows": 105
+    },
+    {
+      "state": "MA",
+      "county": "BOSTON CITY",
+      "wage_year": "2026-27",
+      "rows": 103
+    },
+    {
+      "state": "CT",
+      "county": "HARTFORD CITY",
+      "wage_year": "2025-26",
+      "rows": 101
+    },
+    {
+      "state": "MA",
+      "county": "WALTHAM CITY",
+      "wage_year": "2025-26",
+      "rows": 83
+    },
+    {
+      "state": "GU",
+      "county": "UNKOWN NAME",
+      "wage_year": "2024-25",
+      "rows": 77
+    },
+    {
+      "state": "CT",
+      "county": "FAIRFIELD",
+      "wage_year": "2025-26",
+      "rows": 73
+    },
+    {
+      "state": "GU",
+      "county": "UNKOWN NAME",
+      "wage_year": "2023-24",
+      "rows": 63
+    }
+  ],
+  "top_unmatched_lca_socs": [
+    {
+      "soc_code_raw": "15-1295.00",
+      "soc_title": "Software Developers, Non R&D",
+      "rows": 692
+    },
+    {
+      "soc_code_raw": "15-1296.00",
+      "soc_title": "Software Developers, R&D",
+      "rows": 263
+    },
+    {
+      "soc_code_raw": "15-1217.00",
+      "soc_title": "Computer Systems Analysts, Non R&D",
+      "rows": 147
+    },
+    {
+      "soc_code_raw": "15-1218.00",
+      "soc_title": "Computer Systems Analysts, R&D",
+      "rows": 48
+    },
+    {
+      "soc_code_raw": "15-1293.00",
+      "soc_title": "Computer Programmers, Non R&D",
+      "rows": 48
+    },
+    {
+      "soc_code_raw": "15-1295",
+      "soc_title": "Software Developers, Non R&D",
+      "rows": 48
+    },
+    {
+      "soc_code_raw": "15-1297.00",
+      "soc_title": "Software Quality Assurance Analysts and Testers, Non R&D",
+      "rows": 35
+    },
+    {
+      "soc_code_raw": "3021-11-01 00:00:00",
+      "soc_title": "Computer and Information Systems Managers",
+      "rows": 29
+    },
+    {
+      "soc_code_raw": "15-1296",
+      "soc_title": "Software Developers, R&D",
+      "rows": 23
+    },
+    {
+      "soc_code_raw": "15-1217",
+      "soc_title": "Computer Systems Analysts, Non R&D",
+      "rows": 19
+    },
+    {
+      "soc_code_raw": "15-1247.00",
+      "soc_title": "Computer Network Architects, Non R&D",
+      "rows": 14
+    },
+    {
+      "soc_code_raw": "15-1248.00",
+      "soc_title": "Computer Network Architects, R&D",
+      "rows": 11
+    }
+  ],
+  "oews_2025_summary": {
+    "rows": 413527,
+    "suppressed_tot_emp": 16060,
+    "a_mean_unavailable_star": 5073,
+    "a_mean_topcoded_hash": 362,
+    "a_pct90_topcoded_hash": 380,
+    "annual_only_rows": 16206,
+    "hourly_only_rows": 768,
+    "distinct_detailed_socs": 830
+  },
+  "oews_area_types": [
+    {
+      "area_type": 1,
+      "label": "national",
+      "rows": 177407,
+      "distinct_areas": 1
+    },
+    {
+      "area_type": 2,
+      "label": "state",
+      "rows": 36396,
+      "distinct_areas": 51
+    },
+    {
+      "area_type": 3,
+      "label": "territory",
+      "rows": 1012,
+      "distinct_areas": 3
+    },
+    {
+      "area_type": 4,
+      "label": "metropolitan",
+      "rows": 150023,
+      "distinct_areas": 393
+    },
+    {
+      "area_type": 6,
+      "label": "nonmetropolitan",
+      "rows": 48689,
+      "distinct_areas": 137
+    }
+  ],
+  "occupations_summary": [
+    {
+      "record_source": "oflc_2021_22_legacy_only",
+      "soc_taxonomy": "2010_SOC_or_2019_Hybrid",
+      "rows": 129,
+      "in_oews_2025": 2
+    },
+    {
+      "record_source": "onet_31_1",
+      "soc_taxonomy": "2018_SOC",
+      "rows": 1016,
+      "in_oews_2025": 961
+    }
+  ],
+  "geography_by_series": [
+    {
+      "wage_series": "2021-22",
+      "geo_regime": "pre_2020_census_necta",
+      "rows": 4988,
+      "distinct_areas": 533,
+      "oews_matched_areas": 468
+    },
+    {
+      "wage_series": "2022-23",
+      "geo_regime": "pre_2020_census_necta",
+      "rows": 4988,
+      "distinct_areas": 533,
+      "oews_matched_areas": 468
+    },
+    {
+      "wage_series": "2023-24",
+      "geo_regime": "pre_2020_census_necta",
+      "rows": 4988,
+      "distinct_areas": 533,
+      "oews_matched_areas": 468
+    },
+    {
+      "wage_series": "2024-25",
+      "geo_regime": "pre_2020_census_necta",
+      "rows": 4991,
+      "distinct_areas": 533,
+      "oews_matched_areas": 468
+    },
+    {
+      "wage_series": "2025-26",
+      "geo_regime": "2020_census_msa_county",
+      "rows": 3275,
+      "distinct_areas": 530,
+      "oews_matched_areas": 513
+    },
+    {
+      "wage_series": "2026-27",
+      "geo_regime": "2020_census_msa_county",
+      "rows": 3275,
+      "distinct_areas": 530,
+      "oews_matched_areas": 513
+    }
+  ],
+  "manifest_total_files": 115,
+  "manifest_duplicate_groups": {
+    "8905efbf4f10e38cc230e03a60fbbf82f232e09b51d038a213b3d6cc293c7efe": [
+      "data/raw/oflc_wages/2023-24/Wage Year 2023-24 ACWIA Crosswalks.xlsx",
+      "data/raw/oflc_wages/2024-25/Wage Year 2024-25 ACWIA Crosswalks as of July 2024.xlsx"
+    ],
+    "ff67ac086e73dc39381d7e440351903fbefd5ed3e74646f6e2bfeb3d9de5623a": [
+      "data/raw/oflc_wages/2024-25/oes_soc_occs.csv",
+      "data/raw/oflc_wages/2025-26/oes_soc_occs.csv",
+      "data/raw/oflc_wages/2026-27/oes_soc_occs.csv"
+    ],
+    "a9649fff598414433e058b30cc7ff177e97864f53db2b4e8d2f0e0479048652b": [
+      "data/raw/oflc_wages/2024-25/xwalk_plus.csv",
+      "data/raw/oflc_wages/2025-26/xwalk_plus.csv"
+    ]
+  }
+}

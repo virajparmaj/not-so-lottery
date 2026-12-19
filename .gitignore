@@ -1,0 +1,39 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw & processed datasets (large binaries; documented in data/metadata/manifest.csv)
+data/raw/
+data/processed/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.xlsx
+*.xls
+*.csv
+!data/metadata/manifest.csv
+!reports/**/*.csv
+
+# Local OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+~$*
+
+# Logs & scratch
+*.log
+tmp/
+scratch/

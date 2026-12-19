@@ -1,0 +1,4087 @@
+{
+  "metadata": {
+    "scope": "Certified, latest-appearance, H-1B-only LCAs; FY2026 full year + Q4 comparisons (FY2022 Q4, FY2024 Q4, FY2026 Q4; FY2025 Q4 excluded).",
+    "sf_bay_area_msas": [
+      "41860",
+      "41940"
+    ],
+    "denver_note": "Includes 19740 Denver-Aurora-Centennial and adjacent 14500 Boulder reference counts.",
+    "pool2_tiers": "pool2_tier2a = Risk/Fraud/Lending/Underwriting/Model Risk + Fintech/Bank/Bureau DS/ML; pool2_tier2b = Broader non-finance Tech DS/Decision Science/OR/Stats/Applied ML (NO generic SWE).",
+    "us_remote_note": "US_REMOTE_MULTISTATE lists consolidated employers filing pool LCAs in >=10 states in FY26 as a geographic dispersion proxy only (NOT proof of remote policy)."
+  },
+  "markets": {
+    "Chicago, IL": {
+      "pool1": {
+        "fy26_lcas": 482,
+        "fy26_worker_positions": 558,
+        "fy26_unique_employers": 153,
+        "fy26_employers_ge5_lcas": 19,
+        "fy22_q4_lcas": 83,
+        "fy24_q4_lcas": 72,
+        "fy26_q4_lcas": 36,
+        "q4_pct_change_22_to_26": -56.6,
+        "fy26_p25_wage": 116484.0,
+        "fy26_median_wage": 150000.0,
+        "fy26_p75_wage": 195000.0,
+        "fy26_p90_wage": 250000.0,
+        "fy26_oews_pct": 97.7,
+        "fy26_private_survey_pct": 2.3,
+        "fy26_reported_l1_pct_of_oews": 27.8,
+        "fy26_reported_l2_pct_of_oews": 29.7,
+        "fy26_multi_worksite_pct": 45.9,
+        "fy26_secondary_entity_pct": 0.8,
+        "soc_breakdown": {
+          "13-2099": 208,
+          "13-2051": 196,
+          "13-2054": 42,
+          "15-2051": 12,
+          "15-2041": 10,
+          "19-3011": 5,
+          "15-1252": 4,
+          "41-3031": 3,
+          "15-2031": 2
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 8,
+          "I": 25,
+          "II": 59,
+          "III": 70,
+          "IV": 318,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 24,
+          "I": 71,
+          "II": 83,
+          "III": 85,
+          "IV": 217,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 66,
+            "median_wage": 192973.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "IMC Trading",
+            "fy26_lcas": 33,
+            "median_wage": 250000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Options Clearing Corp (OCC)",
+            "fy26_lcas": 16,
+            "median_wage": 137666.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 15,
+            "median_wage": 140000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Radix Trading",
+            "fy26_lcas": 15,
+            "median_wage": 192000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Akuna Capital",
+            "fy26_lcas": 14,
+            "median_wage": 165000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Goldman Sachs",
+            "fy26_lcas": 14,
+            "median_wage": 87100.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Bank of America",
+            "fy26_lcas": 14,
+            "median_wage": 143225.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Optiver",
+            "fy26_lcas": 14,
+            "median_wage": 200000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "CTC Trading Group",
+            "fy26_lcas": 11,
+            "median_wage": 200000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Belvedere Trading",
+            "fy26_lcas": 11,
+            "median_wage": 140000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "CME Group",
+            "fy26_lcas": 8,
+            "median_wage": 111971.0,
+            "modal_soc": "13-2099"
+          }
+        ]
+      },
+      "pool2_tier2a": {
+        "fy26_lcas": 423,
+        "fy26_worker_positions": 423,
+        "fy26_unique_employers": 85,
+        "fy26_employers_ge5_lcas": 16,
+        "fy22_q4_lcas": 108,
+        "fy24_q4_lcas": 107,
+        "fy26_q4_lcas": 55,
+        "q4_pct_change_22_to_26": -49.1,
+        "fy26_p25_wage": 105500.0,
+        "fy26_median_wage": 131500.0,
+        "fy26_p75_wage": 150000.0,
+        "fy26_p90_wage": 175000.0,
+        "fy26_oews_pct": 83.7,
+        "fy26_private_survey_pct": 16.3,
+        "fy26_reported_l1_pct_of_oews": 13.0,
+        "fy26_reported_l2_pct_of_oews": 29.7,
+        "fy26_multi_worksite_pct": 69.0,
+        "fy26_secondary_entity_pct": 0.5,
+        "soc_breakdown": {
+          "15-2051": 266,
+          "13-2054": 48,
+          "15-2031": 29,
+          "15-2011": 20,
+          "13-2099": 19,
+          "13-2041": 19,
+          "15-2041": 16,
+          "15-1221": 3,
+          "15-1252": 2,
+          "13-2053": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 10,
+          "I": 66,
+          "II": 65,
+          "III": 95,
+          "IV": 185,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 52,
+          "I": 91,
+          "II": 124,
+          "III": 109,
+          "IV": 45,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Capital One (incl. Discover)",
+            "fy26_lcas": 125,
+            "median_wage": 119558.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PayPal",
+            "fy26_lcas": 26,
+            "median_wage": 150000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 25,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Citigroup",
+            "fy26_lcas": 20,
+            "median_wage": 154250.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Options Clearing Corp (OCC)",
+            "fy26_lcas": 18,
+            "median_wage": 131500.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Goldman Sachs",
+            "fy26_lcas": 17,
+            "median_wage": 135000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Avant",
+            "fy26_lcas": 16,
+            "median_wage": 102500.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "CIBC Bank USA",
+            "fy26_lcas": 13,
+            "median_wage": 113150.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 12,
+            "median_wage": 138750.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TransUnion",
+            "fy26_lcas": 12,
+            "median_wage": 107796.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "CME Group",
+            "fy26_lcas": 7,
+            "median_wage": 115000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Chime",
+            "fy26_lcas": 6,
+            "median_wage": 160000.0,
+            "modal_soc": "15-2031"
+          }
+        ]
+      },
+      "pool2_tier2b": {
+        "fy26_lcas": 336,
+        "fy26_worker_positions": 402,
+        "fy26_unique_employers": 209,
+        "fy26_employers_ge5_lcas": 8,
+        "fy22_q4_lcas": 42,
+        "fy24_q4_lcas": 35,
+        "fy26_q4_lcas": 54,
+        "q4_pct_change_22_to_26": 28.6,
+        "fy26_p25_wage": 102000.0,
+        "fy26_median_wage": 124500.0,
+        "fy26_p75_wage": 143170.0,
+        "fy26_p90_wage": 170000.0,
+        "fy26_oews_pct": 97.9,
+        "fy26_private_survey_pct": 2.1,
+        "fy26_reported_l1_pct_of_oews": 17.0,
+        "fy26_reported_l2_pct_of_oews": 37.4,
+        "fy26_multi_worksite_pct": 44.9,
+        "fy26_secondary_entity_pct": 9.2,
+        "soc_breakdown": {
+          "15-2051": 245,
+          "15-1252": 42,
+          "15-2041": 26,
+          "15-2031": 17,
+          "15-1221": 6
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 15,
+          "I": 61,
+          "II": 55,
+          "III": 92,
+          "IV": 106,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 49,
+          "I": 81,
+          "II": 108,
+          "III": 55,
+          "IV": 36,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "BOSTON CONSULTING GROUP",
+            "fy26_lcas": 15,
+            "median_wage": 145000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "UNITED AIRLINES",
+            "fy26_lcas": 12,
+            "median_wage": 126484.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ABBVIE",
+            "fy26_lcas": 10,
+            "median_wage": 139262.0,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "CATERPILLAR",
+            "fy26_lcas": 8,
+            "median_wage": 139818.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Alphabet (Google)",
+            "fy26_lcas": 6,
+            "median_wage": 189000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ANDHUS TECHNOLOGIES",
+            "fy26_lcas": 5,
+            "median_wage": 118000.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "CCC INTELLIGENT SOLUTIONS",
+            "fy26_lcas": 5,
+            "median_wage": 119558.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "COTIVITI",
+            "fy26_lcas": 5,
+            "median_wage": 125000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "SIGNAL LABS",
+            "fy26_lcas": 4,
+            "median_wage": 142158.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "ROYAL CYBER",
+            "fy26_lcas": 4,
+            "median_wage": 119558.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "BLUECROSS BLUESHIELD ASSOCIATION",
+            "fy26_lcas": 4,
+            "median_wage": 143115.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "HERE NORTH AMERICA",
+            "fy26_lcas": 4,
+            "median_wage": 121840.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      },
+      "pool2_combined": {
+        "fy26_lcas": 759,
+        "fy26_worker_positions": 825,
+        "fy26_unique_employers": 294,
+        "fy26_employers_ge5_lcas": 24,
+        "fy22_q4_lcas": 150,
+        "fy24_q4_lcas": 142,
+        "fy26_q4_lcas": 109,
+        "q4_pct_change_22_to_26": -27.3,
+        "fy26_p25_wage": 105180.0,
+        "fy26_median_wage": 127632.0,
+        "fy26_p75_wage": 147168.0,
+        "fy26_p90_wage": 174239.0,
+        "fy26_oews_pct": 90.0,
+        "fy26_private_survey_pct": 10.0,
+        "fy26_reported_l1_pct_of_oews": 14.9,
+        "fy26_reported_l2_pct_of_oews": 33.4,
+        "fy26_multi_worksite_pct": 58.4,
+        "fy26_secondary_entity_pct": 4.3,
+        "soc_breakdown": {
+          "15-2051": 511,
+          "13-2054": 48,
+          "15-2031": 46,
+          "15-1252": 44,
+          "15-2041": 42,
+          "15-2011": 20,
+          "13-2099": 19,
+          "13-2041": 19,
+          "15-1221": 9,
+          "13-2053": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 25,
+          "I": 127,
+          "II": 120,
+          "III": 187,
+          "IV": 291,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 101,
+          "I": 172,
+          "II": 232,
+          "III": 164,
+          "IV": 81,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Capital One (incl. Discover)",
+            "fy26_lcas": 125,
+            "median_wage": 119558.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PayPal",
+            "fy26_lcas": 26,
+            "median_wage": 150000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 25,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Citigroup",
+            "fy26_lcas": 20,
+            "median_wage": 154250.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Options Clearing Corp (OCC)",
+            "fy26_lcas": 18,
+            "median_wage": 131500.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Goldman Sachs",
+            "fy26_lcas": 17,
+            "median_wage": 135000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Avant",
+            "fy26_lcas": 16,
+            "median_wage": 102500.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "BOSTON CONSULTING GROUP",
+            "fy26_lcas": 15,
+            "median_wage": 145000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "CIBC Bank USA",
+            "fy26_lcas": 13,
+            "median_wage": 113150.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 12,
+            "median_wage": 138750.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "UNITED AIRLINES",
+            "fy26_lcas": 12,
+            "median_wage": 126484.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TransUnion",
+            "fy26_lcas": 12,
+            "median_wage": 107796.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      }
+    },
+    "Seattle, WA": {
+      "pool1": {
+        "fy26_lcas": 63,
+        "fy26_worker_positions": 63,
+        "fy26_unique_employers": 31,
+        "fy26_employers_ge5_lcas": 3,
+        "fy22_q4_lcas": 17,
+        "fy24_q4_lcas": 7,
+        "fy26_q4_lcas": 11,
+        "q4_pct_change_22_to_26": -35.3,
+        "fy26_p25_wage": 90000.0,
+        "fy26_median_wage": 115000.0,
+        "fy26_p75_wage": 154000.0,
+        "fy26_p90_wage": 218295.0,
+        "fy26_oews_pct": 93.7,
+        "fy26_private_survey_pct": 6.3,
+        "fy26_reported_l1_pct_of_oews": 23.7,
+        "fy26_reported_l2_pct_of_oews": 37.3,
+        "fy26_multi_worksite_pct": 39.7,
+        "fy26_secondary_entity_pct": 4.8,
+        "soc_breakdown": {
+          "13-2051": 35,
+          "13-2099": 21,
+          "13-2054": 3,
+          "15-2051": 2,
+          "19-3011": 1,
+          "15-2041": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 7,
+          "I": 10,
+          "II": 14,
+          "III": 8,
+          "IV": 22,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 16,
+          "I": 15,
+          "II": 8,
+          "III": 9,
+          "IV": 13,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 13,
+            "median_wage": 195000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "BlackRock",
+            "fy26_lcas": 11,
+            "median_wage": 105000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Morgan Stanley (Parametric)",
+            "fy26_lcas": 5,
+            "median_wage": 74506.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Russell Investments",
+            "fy26_lcas": 3,
+            "median_wage": 99112.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Goldman Sachs",
+            "fy26_lcas": 2,
+            "median_wage": 131000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "FRAZIER MANAGEMENT",
+            "fy26_lcas": 2,
+            "median_wage": 170000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "AURORA WEALTH",
+            "fy26_lcas": 2,
+            "median_wage": 87360.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "CREATE WORLD NORTH AMERICA REAL ESTATE",
+            "fy26_lcas": 2,
+            "median_wage": null,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Wealthfront",
+            "fy26_lcas": 1,
+            "median_wage": 211470.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "OAKTREE CAPITAL MANAGEMENT",
+            "fy26_lcas": 1,
+            "median_wage": 191600.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "HONGXIN WEALTH & TAX PLANNING GROUP US",
+            "fy26_lcas": 1,
+            "median_wage": 57000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "INATAI FOUNDATION",
+            "fy26_lcas": 1,
+            "median_wage": 450000.0,
+            "modal_soc": "13-2051"
+          }
+        ]
+      },
+      "pool2_tier2a": {
+        "fy26_lcas": 109,
+        "fy26_worker_positions": 211,
+        "fy26_unique_employers": 41,
+        "fy26_employers_ge5_lcas": 7,
+        "fy22_q4_lcas": 29,
+        "fy24_q4_lcas": 37,
+        "fy26_q4_lcas": 21,
+        "q4_pct_change_22_to_26": -27.6,
+        "fy26_p25_wage": 130000.0,
+        "fy26_median_wage": 160000.0,
+        "fy26_p75_wage": 196800.0,
+        "fy26_p90_wage": 230000.0,
+        "fy26_oews_pct": 90.8,
+        "fy26_private_survey_pct": 9.2,
+        "fy26_reported_l1_pct_of_oews": 11.1,
+        "fy26_reported_l2_pct_of_oews": 35.4,
+        "fy26_multi_worksite_pct": 50.5,
+        "fy26_secondary_entity_pct": 1.8,
+        "soc_breakdown": {
+          "15-2051": 57,
+          "15-2031": 19,
+          "15-1252": 10,
+          "15-2041": 10,
+          "13-2054": 8,
+          "15-2011": 3,
+          "15-1221": 1,
+          "13-2041": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 8,
+          "II": 28,
+          "III": 25,
+          "IV": 48,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 10,
+          "I": 28,
+          "II": 29,
+          "III": 23,
+          "IV": 19,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 12,
+            "median_wage": 157750.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Stripe",
+            "fy26_lcas": 11,
+            "median_wage": 192000.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 8,
+            "median_wage": 183424.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "Remitly",
+            "fy26_lcas": 7,
+            "median_wage": 164800.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "BlackRock",
+            "fy26_lcas": 7,
+            "median_wage": 105000.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "GEICO",
+            "fy26_lcas": 6,
+            "median_wage": 230000.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "Liberty Mutual",
+            "fy26_lcas": 5,
+            "median_wage": 163322.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Visa",
+            "fy26_lcas": 4,
+            "median_wage": 180000.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "TT COMMERCE & GLOBAL SERVICES",
+            "fy26_lcas": 3,
+            "median_wage": 142000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Coinbase",
+            "fy26_lcas": 3,
+            "median_wage": 196800.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Possible Finance",
+            "fy26_lcas": 3,
+            "median_wage": 165000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "SoFi",
+            "fy26_lcas": 3,
+            "median_wage": 210000.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      },
+      "pool2_tier2b": {
+        "fy26_lcas": 1421,
+        "fy26_worker_positions": 6434,
+        "fy26_unique_employers": 231,
+        "fy26_employers_ge5_lcas": 28,
+        "fy22_q4_lcas": 276,
+        "fy24_q4_lcas": 175,
+        "fy26_q4_lcas": 303,
+        "q4_pct_change_22_to_26": 9.8,
+        "fy26_p25_wage": 153456.0,
+        "fy26_median_wage": 175000.0,
+        "fy26_p75_wage": 197152.0,
+        "fy26_p90_wage": 222160.0,
+        "fy26_oews_pct": 72.3,
+        "fy26_private_survey_pct": 27.5,
+        "fy26_reported_l1_pct_of_oews": 14.4,
+        "fy26_reported_l2_pct_of_oews": 41.7,
+        "fy26_multi_worksite_pct": 29.1,
+        "fy26_secondary_entity_pct": 0.9,
+        "soc_breakdown": {
+          "15-2051": 624,
+          "15-1221": 561,
+          "15-1252": 179,
+          "15-2041": 29,
+          "15-2031": 28
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 38,
+          "I": 143,
+          "II": 587,
+          "III": 336,
+          "IV": 309,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 310,
+          "I": 522,
+          "II": 331,
+          "III": 150,
+          "IV": 100,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Amazon",
+            "fy26_lcas": 711,
+            "median_wage": 170100.0,
+            "modal_soc": "15-1221"
+          },
+          {
+            "employer": "Meta Platforms",
+            "fy26_lcas": 59,
+            "median_wage": 203350.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PINTEREST",
+            "fy26_lcas": 34,
+            "median_wage": 180710.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Expedia",
+            "fy26_lcas": 32,
+            "median_wage": 139474.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ByteDance (TikTok)",
+            "fy26_lcas": 32,
+            "median_wage": 196150.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Databricks",
+            "fy26_lcas": 24,
+            "median_wage": 140100.0,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "TT COMMERCE & GLOBAL SERVICES",
+            "fy26_lcas": 23,
+            "median_wage": 235000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Alphabet (Google)",
+            "fy26_lcas": 21,
+            "median_wage": 200000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TIKTOK USDS JOINT VENTURE",
+            "fy26_lcas": 20,
+            "median_wage": 195760.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "MOLOCO",
+            "fy26_lcas": 17,
+            "median_wage": 164000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ZOOM COMMUNICATIONS",
+            "fy26_lcas": 14,
+            "median_wage": 180710.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "WORKDAY",
+            "fy26_lcas": 12,
+            "median_wage": 206086.0,
+            "modal_soc": "15-1252"
+          }
+        ]
+      },
+      "pool2_combined": {
+        "fy26_lcas": 1530,
+        "fy26_worker_positions": 6645,
+        "fy26_unique_employers": 270,
+        "fy26_employers_ge5_lcas": 35,
+        "fy22_q4_lcas": 305,
+        "fy24_q4_lcas": 212,
+        "fy26_q4_lcas": 324,
+        "q4_pct_change_22_to_26": 6.2,
+        "fy26_p25_wage": 151200.0,
+        "fy26_median_wage": 174085.0,
+        "fy26_p75_wage": 196966.0,
+        "fy26_p90_wage": 223580.0,
+        "fy26_oews_pct": 73.7,
+        "fy26_private_survey_pct": 26.2,
+        "fy26_reported_l1_pct_of_oews": 14.1,
+        "fy26_reported_l2_pct_of_oews": 41.2,
+        "fy26_multi_worksite_pct": 30.6,
+        "fy26_secondary_entity_pct": 1.0,
+        "soc_breakdown": {
+          "15-2051": 681,
+          "15-1221": 562,
+          "15-1252": 189,
+          "15-2031": 47,
+          "15-2041": 39,
+          "13-2054": 8,
+          "15-2011": 3,
+          "13-2041": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 38,
+          "I": 151,
+          "II": 615,
+          "III": 361,
+          "IV": 357,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 320,
+          "I": 550,
+          "II": 360,
+          "III": 173,
+          "IV": 119,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Amazon",
+            "fy26_lcas": 713,
+            "median_wage": 170100.0,
+            "modal_soc": "15-1221"
+          },
+          {
+            "employer": "Meta Platforms",
+            "fy26_lcas": 59,
+            "median_wage": 203350.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PINTEREST",
+            "fy26_lcas": 34,
+            "median_wage": 180710.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Expedia",
+            "fy26_lcas": 32,
+            "median_wage": 139474.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ByteDance (TikTok)",
+            "fy26_lcas": 32,
+            "median_wage": 196150.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TT COMMERCE & GLOBAL SERVICES",
+            "fy26_lcas": 26,
+            "median_wage": 200500.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Databricks",
+            "fy26_lcas": 24,
+            "median_wage": 140100.0,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "Alphabet (Google)",
+            "fy26_lcas": 21,
+            "median_wage": 200000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TIKTOK USDS JOINT VENTURE",
+            "fy26_lcas": 20,
+            "median_wage": 195760.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "MOLOCO",
+            "fy26_lcas": 17,
+            "median_wage": 164000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ZOOM COMMUNICATIONS",
+            "fy26_lcas": 14,
+            "median_wage": 180710.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 12,
+            "median_wage": 157750.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      }
+    },
+    "Portland, OR": {
+      "pool1": {
+        "fy26_lcas": 7,
+        "fy26_worker_positions": 7,
+        "fy26_unique_employers": 5,
+        "fy26_employers_ge5_lcas": 0,
+        "fy22_q4_lcas": 0,
+        "fy24_q4_lcas": 0,
+        "fy26_q4_lcas": 0,
+        "q4_pct_change_22_to_26": null,
+        "fy26_p25_wage": 120000.0,
+        "fy26_median_wage": 150000.0,
+        "fy26_p75_wage": 161500.0,
+        "fy26_p90_wage": 161500.0,
+        "fy26_oews_pct": 100.0,
+        "fy26_private_survey_pct": 0.0,
+        "fy26_reported_l1_pct_of_oews": 0.0,
+        "fy26_reported_l2_pct_of_oews": 42.9,
+        "fy26_multi_worksite_pct": 42.9,
+        "fy26_secondary_entity_pct": 0.0,
+        "soc_breakdown": {
+          "19-3011": 2,
+          "13-2054": 2,
+          "13-2051": 2,
+          "13-2099": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 1,
+          "II": 1,
+          "III": 0,
+          "IV": 3,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 1,
+          "I": 1,
+          "II": 0,
+          "III": 1,
+          "IV": 2,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 2,
+            "median_wage": 161500.0,
+            "modal_soc": "19-3011"
+          },
+          {
+            "employer": "Aginsky Capital Group",
+            "fy26_lcas": 2,
+            "median_wage": null,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "KeyCorp / KeyBanc",
+            "fy26_lcas": 1,
+            "median_wage": 150000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "RVK (RV Kuhns)",
+            "fy26_lcas": 1,
+            "median_wage": 97053.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "D.A. Davidson",
+            "fy26_lcas": 1,
+            "median_wage": 120000.0,
+            "modal_soc": "13-2051"
+          }
+        ]
+      },
+      "pool2_tier2a": {
+        "fy26_lcas": 11,
+        "fy26_worker_positions": 11,
+        "fy26_unique_employers": 9,
+        "fy26_employers_ge5_lcas": 0,
+        "fy22_q4_lcas": 0,
+        "fy24_q4_lcas": 2,
+        "fy26_q4_lcas": 2,
+        "q4_pct_change_22_to_26": null,
+        "fy26_p25_wage": 110000.0,
+        "fy26_median_wage": 140000.0,
+        "fy26_p75_wage": 170000.0,
+        "fy26_p90_wage": 227686.0,
+        "fy26_oews_pct": 100.0,
+        "fy26_private_survey_pct": 0.0,
+        "fy26_reported_l1_pct_of_oews": 9.1,
+        "fy26_reported_l2_pct_of_oews": 36.4,
+        "fy26_multi_worksite_pct": 27.3,
+        "fy26_secondary_entity_pct": 9.1,
+        "soc_breakdown": {
+          "15-2011": 3,
+          "13-2054": 2,
+          "15-2051": 2,
+          "13-2041": 2,
+          "15-2031": 1,
+          "15-2041": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 1,
+          "II": 1,
+          "III": 1,
+          "IV": 6,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 1,
+          "I": 2,
+          "II": 2,
+          "III": 2,
+          "IV": 2,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Aginsky Capital Group",
+            "fy26_lcas": 2,
+            "median_wage": null,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "K-DIMENSIONAL HOLDINGS",
+            "fy26_lcas": 2,
+            "median_wage": 110000.0,
+            "modal_soc": "13-2041"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 1,
+            "median_wage": 263000.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "RELIANCE STANDARD LIFE INSURANCE",
+            "fy26_lcas": 1,
+            "median_wage": 114885.0,
+            "modal_soc": "15-2011"
+          },
+          {
+            "employer": "SECURITY BENEFIT BUSINESS SERVICES",
+            "fy26_lcas": 1,
+            "median_wage": 170000.0,
+            "modal_soc": "15-2011"
+          },
+          {
+            "employer": "First Tech Federal CU",
+            "fy26_lcas": 1,
+            "median_wage": 140000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Corpay",
+            "fy26_lcas": 1,
+            "median_wage": 103000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Mission Lane",
+            "fy26_lcas": 1,
+            "median_wage": 218857.0,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "Empower",
+            "fy26_lcas": 1,
+            "median_wage": 166387.0,
+            "modal_soc": "15-2011"
+          }
+        ]
+      },
+      "pool2_tier2b": {
+        "fy26_lcas": 55,
+        "fy26_worker_positions": 74,
+        "fy26_unique_employers": 20,
+        "fy26_employers_ge5_lcas": 1,
+        "fy22_q4_lcas": 4,
+        "fy24_q4_lcas": 6,
+        "fy26_q4_lcas": 8,
+        "q4_pct_change_22_to_26": null,
+        "fy26_p25_wage": 129890.0,
+        "fy26_median_wage": 129890.0,
+        "fy26_p75_wage": 130380.0,
+        "fy26_p90_wage": 201110.0,
+        "fy26_oews_pct": 96.4,
+        "fy26_private_survey_pct": 1.8,
+        "fy26_reported_l1_pct_of_oews": 11.3,
+        "fy26_reported_l2_pct_of_oews": 39.6,
+        "fy26_multi_worksite_pct": 49.1,
+        "fy26_secondary_entity_pct": 3.6,
+        "soc_breakdown": {
+          "15-2041": 35,
+          "15-2051": 11,
+          "15-1252": 9
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 3,
+          "I": 5,
+          "II": 1,
+          "III": 8,
+          "IV": 37,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 9,
+          "I": 1,
+          "II": 37,
+          "III": 2,
+          "IV": 5,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Intel",
+            "fy26_lcas": 34,
+            "median_wage": 129890.0,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "NIKE",
+            "fy26_lcas": 2,
+            "median_wage": 209634.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "CODE CONNECT",
+            "fy26_lcas": 2,
+            "median_wage": 91593.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "CHOOCH INTELLIGENCE TECHNOLOGIES",
+            "fy26_lcas": 1,
+            "median_wage": 127878.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "COGENT DATA SOLUTIONS",
+            "fy26_lcas": 1,
+            "median_wage": 104187.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "DAIMLER TRUCK NORTH AMERICA",
+            "fy26_lcas": 1,
+            "median_wage": 134701.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "HP",
+            "fy26_lcas": 1,
+            "median_wage": 104187.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "THE REALREAL",
+            "fy26_lcas": 1,
+            "median_wage": 248776.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "WORKDAY",
+            "fy26_lcas": 1,
+            "median_wage": 204800.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "KODIAK ROBOTICS",
+            "fy26_lcas": 1,
+            "median_wage": 210000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ITERATE STUDIO",
+            "fy26_lcas": 1,
+            "median_wage": 105600.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "MONGODB",
+            "fy26_lcas": 1,
+            "median_wage": 159786.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      },
+      "pool2_combined": {
+        "fy26_lcas": 66,
+        "fy26_worker_positions": 85,
+        "fy26_unique_employers": 29,
+        "fy26_employers_ge5_lcas": 1,
+        "fy22_q4_lcas": 4,
+        "fy24_q4_lcas": 8,
+        "fy26_q4_lcas": 10,
+        "q4_pct_change_22_to_26": null,
+        "fy26_p25_wage": 121382.0,
+        "fy26_median_wage": 129890.0,
+        "fy26_p75_wage": 133050.0,
+        "fy26_p90_wage": 208960.0,
+        "fy26_oews_pct": 97.0,
+        "fy26_private_survey_pct": 1.5,
+        "fy26_reported_l1_pct_of_oews": 10.9,
+        "fy26_reported_l2_pct_of_oews": 39.1,
+        "fy26_multi_worksite_pct": 45.5,
+        "fy26_secondary_entity_pct": 4.5,
+        "soc_breakdown": {
+          "15-2041": 36,
+          "15-2051": 13,
+          "15-1252": 9,
+          "15-2011": 3,
+          "13-2054": 2,
+          "13-2041": 2,
+          "15-2031": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 3,
+          "I": 6,
+          "II": 2,
+          "III": 9,
+          "IV": 43,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 10,
+          "I": 3,
+          "II": 39,
+          "III": 4,
+          "IV": 7,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Intel",
+            "fy26_lcas": 34,
+            "median_wage": 129890.0,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "NIKE",
+            "fy26_lcas": 2,
+            "median_wage": 209634.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "Aginsky Capital Group",
+            "fy26_lcas": 2,
+            "median_wage": null,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "K-DIMENSIONAL HOLDINGS",
+            "fy26_lcas": 2,
+            "median_wage": 110000.0,
+            "modal_soc": "13-2041"
+          },
+          {
+            "employer": "CODE CONNECT",
+            "fy26_lcas": 2,
+            "median_wage": 91593.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "CHOOCH INTELLIGENCE TECHNOLOGIES",
+            "fy26_lcas": 1,
+            "median_wage": 127878.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "COGENT DATA SOLUTIONS",
+            "fy26_lcas": 1,
+            "median_wage": 104187.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 1,
+            "median_wage": 263000.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "DAIMLER TRUCK NORTH AMERICA",
+            "fy26_lcas": 1,
+            "median_wage": 134701.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "HP",
+            "fy26_lcas": 1,
+            "median_wage": 104187.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "RELIANCE STANDARD LIFE INSURANCE",
+            "fy26_lcas": 1,
+            "median_wage": 114885.0,
+            "modal_soc": "15-2011"
+          },
+          {
+            "employer": "THE REALREAL",
+            "fy26_lcas": 1,
+            "median_wage": 248776.0,
+            "modal_soc": "15-1252"
+          }
+        ]
+      }
+    },
+    "San Diego, CA": {
+      "pool1": {
+        "fy26_lcas": 30,
+        "fy26_worker_positions": 30,
+        "fy26_unique_employers": 17,
+        "fy26_employers_ge5_lcas": 2,
+        "fy22_q4_lcas": 3,
+        "fy24_q4_lcas": 6,
+        "fy26_q4_lcas": 4,
+        "q4_pct_change_22_to_26": null,
+        "fy26_p25_wage": 103470.0,
+        "fy26_median_wage": 135500.0,
+        "fy26_p75_wage": 158725.0,
+        "fy26_p90_wage": 185500.0,
+        "fy26_oews_pct": 100.0,
+        "fy26_private_survey_pct": 0.0,
+        "fy26_reported_l1_pct_of_oews": 13.3,
+        "fy26_reported_l2_pct_of_oews": 43.3,
+        "fy26_multi_worksite_pct": 23.3,
+        "fy26_secondary_entity_pct": 10.0,
+        "soc_breakdown": {
+          "13-2051": 21,
+          "13-2099": 8,
+          "15-2051": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 5,
+          "II": 5,
+          "III": 4,
+          "IV": 16,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 4,
+          "I": 6,
+          "II": 5,
+          "III": 8,
+          "IV": 7,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "StepStone Group",
+            "fy26_lcas": 6,
+            "median_wage": 135537.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 5,
+            "median_wage": 185000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "IPG Investment Advisors",
+            "fy26_lcas": 3,
+            "median_wage": 113880.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Encore Capital (Midland)",
+            "fy26_lcas": 2,
+            "median_wage": 74500.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Brandes Investment Partners",
+            "fy26_lcas": 2,
+            "median_wage": 150000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "THREE LIONS CAPITAL MANAGEMENT",
+            "fy26_lcas": 1,
+            "median_wage": 120000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "VENTURA TRUST",
+            "fy26_lcas": 1,
+            "median_wage": 100000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "PIMCO",
+            "fy26_lcas": 1,
+            "median_wage": 135000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "HALO PARTNERS",
+            "fy26_lcas": 1,
+            "median_wage": 136000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "CLARIVEST ASSET MANAGEMENT",
+            "fy26_lcas": 1,
+            "median_wage": 125000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "CONTEXT CAPITAL MANAGEMENT",
+            "fy26_lcas": 1,
+            "median_wage": 160000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "GOAL STRUCTURED SOLUTIONS",
+            "fy26_lcas": 1,
+            "median_wage": 70741.0,
+            "modal_soc": "13-2099"
+          }
+        ]
+      },
+      "pool2_tier2a": {
+        "fy26_lcas": 48,
+        "fy26_worker_positions": 48,
+        "fy26_unique_employers": 13,
+        "fy26_employers_ge5_lcas": 3,
+        "fy22_q4_lcas": 7,
+        "fy24_q4_lcas": 31,
+        "fy26_q4_lcas": 4,
+        "q4_pct_change_22_to_26": -42.9,
+        "fy26_p25_wage": 84510.0,
+        "fy26_median_wage": 102710.0,
+        "fy26_p75_wage": 148444.0,
+        "fy26_p90_wage": 180508.0,
+        "fy26_oews_pct": 89.6,
+        "fy26_private_survey_pct": 10.4,
+        "fy26_reported_l1_pct_of_oews": 41.9,
+        "fy26_reported_l2_pct_of_oews": 25.6,
+        "fy26_multi_worksite_pct": 18.8,
+        "fy26_secondary_entity_pct": 0.0,
+        "soc_breakdown": {
+          "15-2051": 32,
+          "15-2031": 13,
+          "13-2041": 2,
+          "15-1252": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 26,
+          "II": 6,
+          "III": 4,
+          "IV": 12,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 26,
+          "I": 6,
+          "II": 5,
+          "III": 3,
+          "IV": 8,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Encore Capital (Midland)",
+            "fy26_lcas": 16,
+            "median_wage": 84200.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Intuit",
+            "fy26_lcas": 15,
+            "median_wage": 148025.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "ICW Group",
+            "fy26_lcas": 5,
+            "median_wage": 102710.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Mulligan Funding",
+            "fy26_lcas": 2,
+            "median_wage": 139900.0,
+            "modal_soc": "13-2041"
+          },
+          {
+            "employer": "National Funding",
+            "fy26_lcas": 2,
+            "median_wage": 89132.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Axos Financial",
+            "fy26_lcas": 1,
+            "median_wage": 103000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "AGILITY CREDIT",
+            "fy26_lcas": 1,
+            "median_wage": 120000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Coinbase",
+            "fy26_lcas": 1,
+            "median_wage": 256500.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "Experian",
+            "fy26_lcas": 1,
+            "median_wage": 179780.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TRUIST BANK",
+            "fy26_lcas": 1,
+            "median_wage": 110000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Gusto",
+            "fy26_lcas": 1,
+            "median_wage": 250000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ENDEAVOR BANK",
+            "fy26_lcas": 1,
+            "median_wage": 97906.0,
+            "modal_soc": "13-2041"
+          }
+        ]
+      },
+      "pool2_tier2b": {
+        "fy26_lcas": 199,
+        "fy26_worker_positions": 2887,
+        "fy26_unique_employers": 81,
+        "fy26_employers_ge5_lcas": 5,
+        "fy22_q4_lcas": 22,
+        "fy24_q4_lcas": 29,
+        "fy26_q4_lcas": 29,
+        "q4_pct_change_22_to_26": 31.8,
+        "fy26_p25_wage": 130187.0,
+        "fy26_median_wage": 159099.0,
+        "fy26_p75_wage": 175100.0,
+        "fy26_p90_wage": 190720.0,
+        "fy26_oews_pct": 98.5,
+        "fy26_private_survey_pct": 1.5,
+        "fy26_reported_l1_pct_of_oews": 20.4,
+        "fy26_reported_l2_pct_of_oews": 41.8,
+        "fy26_multi_worksite_pct": 16.6,
+        "fy26_secondary_entity_pct": 3.5,
+        "soc_breakdown": {
+          "15-2051": 78,
+          "15-1221": 67,
+          "15-1252": 39,
+          "15-2031": 8,
+          "15-2041": 7
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 31,
+          "II": 37,
+          "III": 43,
+          "IV": 82,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 36,
+          "I": 39,
+          "II": 50,
+          "III": 54,
+          "IV": 14,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Amazon",
+            "fy26_lcas": 65,
+            "median_wage": 170000.0,
+            "modal_soc": "15-1221"
+          },
+          {
+            "employer": "Qualcomm",
+            "fy26_lcas": 20,
+            "median_wage": 158400.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "Apple",
+            "fy26_lcas": 7,
+            "median_wage": 163300.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "MEDWATCHERS",
+            "fy26_lcas": 6,
+            "median_wage": 111500.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "QUALCOMM",
+            "fy26_lcas": 5,
+            "median_wage": 116958.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "4PEXONIC",
+            "fy26_lcas": 4,
+            "median_wage": null,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "AICADIUM",
+            "fy26_lcas": 4,
+            "median_wage": 102600.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ServiceNow",
+            "fy26_lcas": 2,
+            "median_wage": 161304.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "SAMSUNG SEMICONDUCTOR",
+            "fy26_lcas": 2,
+            "median_wage": 130187.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "NAMO TECHNOLOGIES",
+            "fy26_lcas": 2,
+            "median_wage": 130915.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ROMOYA",
+            "fy26_lcas": 2,
+            "median_wage": 120000.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "EQUALEARNING",
+            "fy26_lcas": 2,
+            "median_wage": 85200.0,
+            "modal_soc": "15-2031"
+          }
+        ]
+      },
+      "pool2_combined": {
+        "fy26_lcas": 247,
+        "fy26_worker_positions": 2935,
+        "fy26_unique_employers": 94,
+        "fy26_employers_ge5_lcas": 8,
+        "fy22_q4_lcas": 29,
+        "fy24_q4_lcas": 60,
+        "fy26_q4_lcas": 33,
+        "q4_pct_change_22_to_26": 13.8,
+        "fy26_p25_wage": 116958.0,
+        "fy26_median_wage": 153000.0,
+        "fy26_p75_wage": 175000.0,
+        "fy26_p90_wage": 190000.0,
+        "fy26_oews_pct": 96.8,
+        "fy26_private_survey_pct": 3.2,
+        "fy26_reported_l1_pct_of_oews": 24.3,
+        "fy26_reported_l2_pct_of_oews": 38.9,
+        "fy26_multi_worksite_pct": 17.0,
+        "fy26_secondary_entity_pct": 2.8,
+        "soc_breakdown": {
+          "15-2051": 110,
+          "15-1221": 67,
+          "15-1252": 40,
+          "15-2031": 21,
+          "15-2041": 7,
+          "13-2041": 2
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 57,
+          "II": 43,
+          "III": 47,
+          "IV": 94,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 62,
+          "I": 45,
+          "II": 55,
+          "III": 57,
+          "IV": 22,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Amazon",
+            "fy26_lcas": 65,
+            "median_wage": 170000.0,
+            "modal_soc": "15-1221"
+          },
+          {
+            "employer": "Qualcomm",
+            "fy26_lcas": 20,
+            "median_wage": 158400.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "Encore Capital (Midland)",
+            "fy26_lcas": 16,
+            "median_wage": 84200.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Intuit",
+            "fy26_lcas": 15,
+            "median_wage": 148025.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "Apple",
+            "fy26_lcas": 7,
+            "median_wage": 163300.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "MEDWATCHERS",
+            "fy26_lcas": 6,
+            "median_wage": 111500.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "QUALCOMM",
+            "fy26_lcas": 5,
+            "median_wage": 116958.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ICW Group",
+            "fy26_lcas": 5,
+            "median_wage": 102710.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "4PEXONIC",
+            "fy26_lcas": 4,
+            "median_wage": null,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "AICADIUM",
+            "fy26_lcas": 4,
+            "median_wage": 102600.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Mulligan Funding",
+            "fy26_lcas": 2,
+            "median_wage": 139900.0,
+            "modal_soc": "13-2041"
+          },
+          {
+            "employer": "ServiceNow",
+            "fy26_lcas": 2,
+            "median_wage": 161304.0,
+            "modal_soc": "15-1252"
+          }
+        ]
+      }
+    },
+    "Denver, CO": {
+      "pool1": {
+        "fy26_lcas": 33,
+        "fy26_worker_positions": 33,
+        "fy26_unique_employers": 15,
+        "fy26_employers_ge5_lcas": 3,
+        "fy22_q4_lcas": 10,
+        "fy24_q4_lcas": 0,
+        "fy26_q4_lcas": 5,
+        "q4_pct_change_22_to_26": -50.0,
+        "fy26_p25_wage": 105000.0,
+        "fy26_median_wage": 127995.0,
+        "fy26_p75_wage": 165000.0,
+        "fy26_p90_wage": 201000.0,
+        "fy26_oews_pct": 90.9,
+        "fy26_private_survey_pct": 9.1,
+        "fy26_reported_l1_pct_of_oews": 30.0,
+        "fy26_reported_l2_pct_of_oews": 36.7,
+        "fy26_multi_worksite_pct": 51.5,
+        "fy26_secondary_entity_pct": 0.0,
+        "soc_breakdown": {
+          "13-2051": 21,
+          "13-2099": 5,
+          "13-2054": 5,
+          "15-2051": 1,
+          "15-2021": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 1,
+          "I": 3,
+          "II": 11,
+          "III": 5,
+          "IV": 13,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 2,
+          "I": 12,
+          "II": 6,
+          "III": 5,
+          "IV": 7,
+          "Unavailable": 1
+        },
+        "top_employers": [
+          {
+            "employer": "Partners Group",
+            "fy26_lcas": 9,
+            "median_wage": 155000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Charles Schwab",
+            "fy26_lcas": 5,
+            "median_wage": 127995.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Janus Henderson",
+            "fy26_lcas": 5,
+            "median_wage": 129501.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 2,
+            "median_wage": 107687.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Ares Management",
+            "fy26_lcas": 2,
+            "median_wage": 102500.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "STRATEGIC ADVISERS LLC D/B/A FIDELITY INVESTMENTS",
+            "fy26_lcas": 1,
+            "median_wage": 147742.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "CARRACK CAPITAL",
+            "fy26_lcas": 1,
+            "median_wage": 120000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PHOENIX ANALYTIC SERVICES",
+            "fy26_lcas": 1,
+            "median_wage": 85000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "GLC ADVISORS & CO",
+            "fy26_lcas": 1,
+            "median_wage": 100000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "D.A. Davidson",
+            "fy26_lcas": 1,
+            "median_wage": 74880.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "PWP EMPLOYER",
+            "fy26_lcas": 1,
+            "median_wage": 185000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "BNP PARIBAS FINANCIAL SERVICES",
+            "fy26_lcas": 1,
+            "median_wage": 124000.0,
+            "modal_soc": "13-2054"
+          }
+        ]
+      },
+      "pool2_tier2a": {
+        "fy26_lcas": 30,
+        "fy26_worker_positions": 30,
+        "fy26_unique_employers": 19,
+        "fy26_employers_ge5_lcas": 0,
+        "fy22_q4_lcas": 3,
+        "fy24_q4_lcas": 6,
+        "fy26_q4_lcas": 7,
+        "q4_pct_change_22_to_26": null,
+        "fy26_p25_wage": 98125.0,
+        "fy26_median_wage": 119478.0,
+        "fy26_p75_wage": 147447.0,
+        "fy26_p90_wage": 170808.0,
+        "fy26_oews_pct": 100.0,
+        "fy26_private_survey_pct": 0.0,
+        "fy26_reported_l1_pct_of_oews": 16.7,
+        "fy26_reported_l2_pct_of_oews": 20.0,
+        "fy26_multi_worksite_pct": 46.7,
+        "fy26_secondary_entity_pct": 3.3,
+        "soc_breakdown": {
+          "15-2051": 15,
+          "15-2031": 4,
+          "13-2099": 3,
+          "13-2054": 3,
+          "15-2041": 3,
+          "13-2053": 1,
+          "13-2041": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 1,
+          "I": 7,
+          "II": 6,
+          "III": 9,
+          "IV": 7,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 8,
+          "I": 6,
+          "II": 10,
+          "III": 2,
+          "IV": 4,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Robinhood",
+            "fy26_lcas": 3,
+            "median_wage": 123635.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "Visa",
+            "fy26_lcas": 3,
+            "median_wage": 135013.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TransUnion",
+            "fy26_lcas": 3,
+            "median_wage": 145787.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Charles Schwab",
+            "fy26_lcas": 2,
+            "median_wage": 165312.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 2,
+            "median_wage": 151202.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "U.S. Bank",
+            "fy26_lcas": 2,
+            "median_wage": 118955.0,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "Regions Bank",
+            "fy26_lcas": 2,
+            "median_wage": 115357.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Janus Henderson",
+            "fy26_lcas": 2,
+            "median_wage": 130000.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Intuit",
+            "fy26_lcas": 1,
+            "median_wage": 169787.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ALLIANT INSURANCE SERVICES",
+            "fy26_lcas": 1,
+            "median_wage": 75712.0,
+            "modal_soc": "13-2053"
+          },
+          {
+            "employer": "COBANK ACB",
+            "fy26_lcas": 1,
+            "median_wage": 100000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "DANDELION PAYMENTS",
+            "fy26_lcas": 1,
+            "median_wage": 77250.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      },
+      "pool2_tier2b": {
+        "fy26_lcas": 77,
+        "fy26_worker_positions": 303,
+        "fy26_unique_employers": 49,
+        "fy26_employers_ge5_lcas": 3,
+        "fy22_q4_lcas": 6,
+        "fy24_q4_lcas": 12,
+        "fy26_q4_lcas": 22,
+        "q4_pct_change_22_to_26": 266.7,
+        "fy26_p25_wage": 95840.0,
+        "fy26_median_wage": 118000.0,
+        "fy26_p75_wage": 143400.0,
+        "fy26_p90_wage": 169600.0,
+        "fy26_oews_pct": 97.4,
+        "fy26_private_survey_pct": 2.6,
+        "fy26_reported_l1_pct_of_oews": 18.7,
+        "fy26_reported_l2_pct_of_oews": 38.7,
+        "fy26_multi_worksite_pct": 39.0,
+        "fy26_secondary_entity_pct": 13.0,
+        "soc_breakdown": {
+          "15-2051": 58,
+          "15-1252": 10,
+          "15-2031": 6,
+          "15-1221": 2,
+          "15-2041": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 4,
+          "I": 22,
+          "II": 24,
+          "III": 16,
+          "IV": 9,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 23,
+          "I": 30,
+          "II": 14,
+          "III": 4,
+          "IV": 3,
+          "Unavailable": 1
+        },
+        "top_employers": [
+          {
+            "employer": "DISH WIRELESS",
+            "fy26_lcas": 7,
+            "median_wage": 95680.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "WORKDAY",
+            "fy26_lcas": 6,
+            "median_wage": 145300.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "DISH NETWORK",
+            "fy26_lcas": 5,
+            "median_wage": 115357.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "VASTA INFOTECH",
+            "fy26_lcas": 3,
+            "median_wage": 103854.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Alphabet (Google)",
+            "fy26_lcas": 3,
+            "median_wage": 143000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "GUZMAN ENERGY",
+            "fy26_lcas": 2,
+            "median_wage": 116500.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "Qualcomm",
+            "fy26_lcas": 2,
+            "median_wage": 185869.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "Redwood Trust",
+            "fy26_lcas": 2,
+            "median_wage": 115000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PARENT POSSIBLE",
+            "fy26_lcas": 2,
+            "median_wage": 64605.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "LUMEN TECHNOLOGIES SERVICE GROUP",
+            "fy26_lcas": 2,
+            "median_wage": 133500.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "SHUBH SOLUTIONS",
+            "fy26_lcas": 2,
+            "median_wage": 124821.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "THE TRADE DESK",
+            "fy26_lcas": 2,
+            "median_wage": 125185.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      },
+      "pool2_combined": {
+        "fy26_lcas": 107,
+        "fy26_worker_positions": 333,
+        "fy26_unique_employers": 67,
+        "fy26_employers_ge5_lcas": 3,
+        "fy22_q4_lcas": 9,
+        "fy24_q4_lcas": 18,
+        "fy26_q4_lcas": 29,
+        "q4_pct_change_22_to_26": 222.2,
+        "fy26_p25_wage": 97000.0,
+        "fy26_median_wage": 118955.0,
+        "fy26_p75_wage": 145787.0,
+        "fy26_p90_wage": 169915.0,
+        "fy26_oews_pct": 98.1,
+        "fy26_private_survey_pct": 1.9,
+        "fy26_reported_l1_pct_of_oews": 18.1,
+        "fy26_reported_l2_pct_of_oews": 33.3,
+        "fy26_multi_worksite_pct": 41.1,
+        "fy26_secondary_entity_pct": 10.3,
+        "soc_breakdown": {
+          "15-2051": 73,
+          "15-2031": 10,
+          "15-1252": 10,
+          "15-2041": 4,
+          "13-2099": 3,
+          "13-2054": 3,
+          "15-1221": 2,
+          "13-2053": 1,
+          "13-2041": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 5,
+          "I": 29,
+          "II": 30,
+          "III": 25,
+          "IV": 16,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 31,
+          "I": 36,
+          "II": 24,
+          "III": 6,
+          "IV": 7,
+          "Unavailable": 1
+        },
+        "top_employers": [
+          {
+            "employer": "DISH WIRELESS",
+            "fy26_lcas": 8,
+            "median_wage": 95770.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "WORKDAY",
+            "fy26_lcas": 6,
+            "median_wage": 145300.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "DISH NETWORK",
+            "fy26_lcas": 5,
+            "median_wage": 115357.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Robinhood",
+            "fy26_lcas": 3,
+            "median_wage": 123635.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "VASTA INFOTECH",
+            "fy26_lcas": 3,
+            "median_wage": 103854.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Visa",
+            "fy26_lcas": 3,
+            "median_wage": 135013.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TransUnion",
+            "fy26_lcas": 3,
+            "median_wage": 145787.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Alphabet (Google)",
+            "fy26_lcas": 3,
+            "median_wage": 143000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Charles Schwab",
+            "fy26_lcas": 2,
+            "median_wage": 165312.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 2,
+            "median_wage": 151202.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "GUZMAN ENERGY",
+            "fy26_lcas": 2,
+            "median_wage": 116500.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "Qualcomm",
+            "fy26_lcas": 2,
+            "median_wage": 185869.0,
+            "modal_soc": "15-1252"
+          }
+        ]
+      }
+    },
+    "SF Bay Area, CA": {
+      "pool1": {
+        "fy26_lcas": 585,
+        "fy26_worker_positions": 1064,
+        "fy26_unique_employers": 217,
+        "fy26_employers_ge5_lcas": 19,
+        "fy22_q4_lcas": 95,
+        "fy24_q4_lcas": 87,
+        "fy26_q4_lcas": 84,
+        "q4_pct_change_22_to_26": -11.6,
+        "fy26_p25_wage": 140000.0,
+        "fy26_median_wage": 175000.0,
+        "fy26_p75_wage": 200500.0,
+        "fy26_p90_wage": 250000.0,
+        "fy26_oews_pct": 97.9,
+        "fy26_private_survey_pct": 2.1,
+        "fy26_reported_l1_pct_of_oews": 18.2,
+        "fy26_reported_l2_pct_of_oews": 37.2,
+        "fy26_multi_worksite_pct": 39.8,
+        "fy26_secondary_entity_pct": 1.9,
+        "soc_breakdown": {
+          "13-2051": 458,
+          "13-2099": 94,
+          "13-2054": 12,
+          "15-2041": 5,
+          "19-3011": 5,
+          "15-2051": 5,
+          "15-2021": 4,
+          "15-2031": 1,
+          "15-1252": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 4,
+          "I": 47,
+          "II": 80,
+          "III": 98,
+          "IV": 342,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 34,
+          "I": 99,
+          "II": 156,
+          "III": 123,
+          "IV": 154,
+          "Unavailable": 5
+        },
+        "top_employers": [
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 70,
+            "median_wage": 185000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "BlackRock",
+            "fy26_lcas": 40,
+            "median_wage": 150000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 34,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Bank of America",
+            "fy26_lcas": 27,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Morgan Stanley",
+            "fy26_lcas": 22,
+            "median_wage": 178989.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Wells Fargo",
+            "fy26_lcas": 21,
+            "median_wage": 167000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Goldman Sachs",
+            "fy26_lcas": 19,
+            "median_wage": 225000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Citigroup",
+            "fy26_lcas": 11,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Dodge & Cox",
+            "fy26_lcas": 10,
+            "median_wage": 181500.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Evercore",
+            "fy26_lcas": 9,
+            "median_wage": 185000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Barclays",
+            "fy26_lcas": 8,
+            "median_wage": 212500.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Jefferies",
+            "fy26_lcas": 7,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2051"
+          }
+        ]
+      },
+      "pool2_tier2a": {
+        "fy26_lcas": 654,
+        "fy26_worker_positions": 1074,
+        "fy26_unique_employers": 103,
+        "fy26_employers_ge5_lcas": 20,
+        "fy22_q4_lcas": 116,
+        "fy24_q4_lcas": 122,
+        "fy26_q4_lcas": 103,
+        "q4_pct_change_22_to_26": -11.2,
+        "fy26_p25_wage": 152849.0,
+        "fy26_median_wage": 179300.0,
+        "fy26_p75_wage": 209082.0,
+        "fy26_p90_wage": 240000.0,
+        "fy26_oews_pct": 70.8,
+        "fy26_private_survey_pct": 29.2,
+        "fy26_reported_l1_pct_of_oews": 10.6,
+        "fy26_reported_l2_pct_of_oews": 26.3,
+        "fy26_multi_worksite_pct": 45.1,
+        "fy26_secondary_entity_pct": 0.6,
+        "soc_breakdown": {
+          "15-2051": 335,
+          "15-2031": 154,
+          "15-2041": 44,
+          "15-1252": 36,
+          "15-1221": 35,
+          "13-2054": 27,
+          "13-2041": 10,
+          "13-2099": 7,
+          "13-2053": 4,
+          "15-2011": 2
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 16,
+          "I": 77,
+          "II": 174,
+          "III": 171,
+          "IV": 213,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 88,
+          "I": 178,
+          "II": 196,
+          "III": 108,
+          "IV": 81,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Intuit",
+            "fy26_lcas": 157,
+            "median_wage": 175624.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "PayPal",
+            "fy26_lcas": 69,
+            "median_wage": 190000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Visa",
+            "fy26_lcas": 39,
+            "median_wage": 169614.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Capital One (incl. Discover)",
+            "fy26_lcas": 39,
+            "median_wage": 170830.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 37,
+            "median_wage": 174304.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 30,
+            "median_wage": 173275.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Chime",
+            "fy26_lcas": 23,
+            "median_wage": 200000.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "LendingClub",
+            "fy26_lcas": 17,
+            "median_wage": 150000.0,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "GEICO",
+            "fy26_lcas": 16,
+            "median_wage": 245000.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "Robinhood",
+            "fy26_lcas": 16,
+            "median_wage": 179000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Stripe",
+            "fy26_lcas": 14,
+            "median_wage": 185000.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "SoFi",
+            "fy26_lcas": 11,
+            "median_wage": 194250.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      },
+      "pool2_tier2b": {
+        "fy26_lcas": 3427,
+        "fy26_worker_positions": 10842,
+        "fy26_unique_employers": 766,
+        "fy26_employers_ge5_lcas": 92,
+        "fy22_q4_lcas": 351,
+        "fy24_q4_lcas": 554,
+        "fy26_q4_lcas": 678,
+        "q4_pct_change_22_to_26": 93.2,
+        "fy26_p25_wage": 168810.0,
+        "fy26_median_wage": 194834.0,
+        "fy26_p75_wage": 226138.0,
+        "fy26_p90_wage": 270794.0,
+        "fy26_oews_pct": 78.1,
+        "fy26_private_survey_pct": 21.9,
+        "fy26_reported_l1_pct_of_oews": 17.8,
+        "fy26_reported_l2_pct_of_oews": 39.0,
+        "fy26_multi_worksite_pct": 46.8,
+        "fy26_secondary_entity_pct": 1.9,
+        "soc_breakdown": {
+          "15-2051": 1842,
+          "15-1252": 833,
+          "15-1221": 548,
+          "15-2031": 120,
+          "15-2041": 84
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 159,
+          "I": 505,
+          "II": 1155,
+          "III": 705,
+          "IV": 838,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 721,
+          "I": 1114,
+          "II": 800,
+          "III": 391,
+          "IV": 336,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Amazon",
+            "fy26_lcas": 349,
+            "median_wage": 200500.0,
+            "modal_soc": "15-1221"
+          },
+          {
+            "employer": "Alphabet (Google)",
+            "fy26_lcas": 233,
+            "median_wage": 205000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Meta Platforms",
+            "fy26_lcas": 208,
+            "median_wage": 214002.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ADOBE",
+            "fy26_lcas": 182,
+            "median_wage": 193600.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "WAL-MART ASSOCIATES",
+            "fy26_lcas": 132,
+            "median_wage": 172170.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ByteDance (TikTok)",
+            "fy26_lcas": 96,
+            "median_wage": 261750.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Apple",
+            "fy26_lcas": 94,
+            "median_wage": 175500.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TT COMMERCE & GLOBAL SERVICES",
+            "fy26_lcas": 69,
+            "median_wage": 221930.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TESLA",
+            "fy26_lcas": 64,
+            "median_wage": 233318.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "Uber",
+            "fy26_lcas": 59,
+            "median_wage": 187100.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TIKTOK USDS JOINT VENTURE",
+            "fy26_lcas": 52,
+            "median_wage": 203400.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PINTEREST",
+            "fy26_lcas": 48,
+            "median_wage": 187741.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      },
+      "pool2_combined": {
+        "fy26_lcas": 4081,
+        "fy26_worker_positions": 11916,
+        "fy26_unique_employers": 865,
+        "fy26_employers_ge5_lcas": 114,
+        "fy22_q4_lcas": 467,
+        "fy24_q4_lcas": 676,
+        "fy26_q4_lcas": 781,
+        "q4_pct_change_22_to_26": 67.2,
+        "fy26_p25_wage": 165000.0,
+        "fy26_median_wage": 192000.0,
+        "fy26_p75_wage": 225077.0,
+        "fy26_p90_wage": 266396.0,
+        "fy26_oews_pct": 76.9,
+        "fy26_private_survey_pct": 23.0,
+        "fy26_reported_l1_pct_of_oews": 16.8,
+        "fy26_reported_l2_pct_of_oews": 37.2,
+        "fy26_multi_worksite_pct": 46.6,
+        "fy26_secondary_entity_pct": 1.7,
+        "soc_breakdown": {
+          "15-2051": 2177,
+          "15-1252": 869,
+          "15-1221": 583,
+          "15-2031": 274,
+          "15-2041": 128,
+          "13-2054": 27,
+          "13-2041": 10,
+          "13-2099": 7,
+          "13-2053": 4,
+          "15-2011": 2
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 175,
+          "I": 582,
+          "II": 1329,
+          "III": 876,
+          "IV": 1051,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 809,
+          "I": 1292,
+          "II": 996,
+          "III": 499,
+          "IV": 417,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Amazon",
+            "fy26_lcas": 349,
+            "median_wage": 200500.0,
+            "modal_soc": "15-1221"
+          },
+          {
+            "employer": "Alphabet (Google)",
+            "fy26_lcas": 233,
+            "median_wage": 205000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Meta Platforms",
+            "fy26_lcas": 208,
+            "median_wage": 214002.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ADOBE",
+            "fy26_lcas": 182,
+            "median_wage": 193600.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Intuit",
+            "fy26_lcas": 157,
+            "median_wage": 175624.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "WAL-MART ASSOCIATES",
+            "fy26_lcas": 132,
+            "median_wage": 172170.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ByteDance (TikTok)",
+            "fy26_lcas": 96,
+            "median_wage": 261750.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Apple",
+            "fy26_lcas": 94,
+            "median_wage": 175500.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PayPal",
+            "fy26_lcas": 69,
+            "median_wage": 190000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TT COMMERCE & GLOBAL SERVICES",
+            "fy26_lcas": 69,
+            "median_wage": 221930.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TESLA",
+            "fy26_lcas": 64,
+            "median_wage": 233318.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "Uber",
+            "fy26_lcas": 59,
+            "median_wage": 187100.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      }
+    },
+    "Sacramento, CA": {
+      "pool1": {
+        "fy26_lcas": 2,
+        "fy26_worker_positions": 2,
+        "fy26_unique_employers": 1,
+        "fy26_employers_ge5_lcas": 0,
+        "fy22_q4_lcas": 0,
+        "fy24_q4_lcas": 0,
+        "fy26_q4_lcas": 0,
+        "q4_pct_change_22_to_26": null,
+        "fy26_p25_wage": 132622.0,
+        "fy26_median_wage": 133994.0,
+        "fy26_p75_wage": 135367.0,
+        "fy26_p90_wage": 136190.0,
+        "fy26_oews_pct": 100.0,
+        "fy26_private_survey_pct": 0.0,
+        "fy26_reported_l1_pct_of_oews": 0.0,
+        "fy26_reported_l2_pct_of_oews": 0.0,
+        "fy26_multi_worksite_pct": 100.0,
+        "fy26_secondary_entity_pct": 0.0,
+        "soc_breakdown": {
+          "13-2051": 2
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 1,
+          "IV": 1,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 2,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "CalPERS",
+            "fy26_lcas": 2,
+            "median_wage": 133994.0,
+            "modal_soc": "13-2051"
+          }
+        ]
+      },
+      "pool2_tier2a": {
+        "fy26_lcas": 2,
+        "fy26_worker_positions": 2,
+        "fy26_unique_employers": 2,
+        "fy26_employers_ge5_lcas": 0,
+        "fy22_q4_lcas": 1,
+        "fy24_q4_lcas": 1,
+        "fy26_q4_lcas": 1,
+        "q4_pct_change_22_to_26": null,
+        "fy26_p25_wage": 188209.0,
+        "fy26_median_wage": 196419.0,
+        "fy26_p75_wage": 204628.0,
+        "fy26_p90_wage": 209554.0,
+        "fy26_oews_pct": 100.0,
+        "fy26_private_survey_pct": 0.0,
+        "fy26_reported_l1_pct_of_oews": 0.0,
+        "fy26_reported_l2_pct_of_oews": 0.0,
+        "fy26_multi_worksite_pct": 50.0,
+        "fy26_secondary_entity_pct": 0.0,
+        "soc_breakdown": {
+          "15-2051": 1,
+          "13-2099": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 2,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 2,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Varo Bank",
+            "fy26_lcas": 1,
+            "median_wage": 180000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Golden 1 Credit Union",
+            "fy26_lcas": 1,
+            "median_wage": 212837.0,
+            "modal_soc": "13-2099"
+          }
+        ]
+      },
+      "pool2_tier2b": {
+        "fy26_lcas": 38,
+        "fy26_worker_positions": 236,
+        "fy26_unique_employers": 29,
+        "fy26_employers_ge5_lcas": 0,
+        "fy22_q4_lcas": 0,
+        "fy24_q4_lcas": 2,
+        "fy26_q4_lcas": 4,
+        "q4_pct_change_22_to_26": null,
+        "fy26_p25_wage": 108430.0,
+        "fy26_median_wage": 125000.0,
+        "fy26_p75_wage": 140760.0,
+        "fy26_p90_wage": 156200.0,
+        "fy26_oews_pct": 100.0,
+        "fy26_private_survey_pct": 0.0,
+        "fy26_reported_l1_pct_of_oews": 7.9,
+        "fy26_reported_l2_pct_of_oews": 36.8,
+        "fy26_multi_worksite_pct": 18.4,
+        "fy26_secondary_entity_pct": 7.9,
+        "soc_breakdown": {
+          "15-2051": 30,
+          "15-1252": 3,
+          "15-2041": 2,
+          "15-2031": 2,
+          "15-1221": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 7,
+          "II": 8,
+          "III": 7,
+          "IV": 15,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 7,
+          "I": 10,
+          "II": 10,
+          "III": 6,
+          "IV": 4,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "MICRON TECHNOLOGY",
+            "fy26_lcas": 2,
+            "median_wage": 167219.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TECH-NET",
+            "fy26_lcas": 2,
+            "median_wage": 108430.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ENDPOINT CLINICAL",
+            "fy26_lcas": 2,
+            "median_wage": 120275.0,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "BRIGHT VISION TECHNOLOGIES",
+            "fy26_lcas": 2,
+            "median_wage": 92352.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "SUBTLE MEDICAL",
+            "fy26_lcas": 2,
+            "median_wage": 127500.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "JACOBS ENGINEERING GROUP",
+            "fy26_lcas": 2,
+            "median_wage": 100610.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Qualcomm",
+            "fy26_lcas": 2,
+            "median_wage": 132696.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "SORENSON COMMUNICATIONS",
+            "fy26_lcas": 2,
+            "median_wage": 140760.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TIAMI LABS",
+            "fy26_lcas": 2,
+            "median_wage": 145000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "VS SOLUTIONS",
+            "fy26_lcas": 1,
+            "median_wage": 96000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "NEXYOM",
+            "fy26_lcas": 1,
+            "median_wage": 173000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "CELER SYSTEMS",
+            "fy26_lcas": 1,
+            "median_wage": 108430.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      },
+      "pool2_combined": {
+        "fy26_lcas": 40,
+        "fy26_worker_positions": 238,
+        "fy26_unique_employers": 31,
+        "fy26_employers_ge5_lcas": 0,
+        "fy22_q4_lcas": 1,
+        "fy24_q4_lcas": 3,
+        "fy26_q4_lcas": 5,
+        "q4_pct_change_22_to_26": null,
+        "fy26_p25_wage": 108430.0,
+        "fy26_median_wage": 125550.0,
+        "fy26_p75_wage": 140780.0,
+        "fy26_p90_wage": 182888.0,
+        "fy26_oews_pct": 100.0,
+        "fy26_private_survey_pct": 0.0,
+        "fy26_reported_l1_pct_of_oews": 7.5,
+        "fy26_reported_l2_pct_of_oews": 35.0,
+        "fy26_multi_worksite_pct": 20.0,
+        "fy26_secondary_entity_pct": 7.5,
+        "soc_breakdown": {
+          "15-2051": 31,
+          "15-1252": 3,
+          "15-2041": 2,
+          "15-2031": 2,
+          "13-2099": 1,
+          "15-1221": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 7,
+          "II": 8,
+          "III": 7,
+          "IV": 17,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 7,
+          "I": 10,
+          "II": 10,
+          "III": 6,
+          "IV": 6,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "MICRON TECHNOLOGY",
+            "fy26_lcas": 2,
+            "median_wage": 167219.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TECH-NET",
+            "fy26_lcas": 2,
+            "median_wage": 108430.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ENDPOINT CLINICAL",
+            "fy26_lcas": 2,
+            "median_wage": 120275.0,
+            "modal_soc": "15-2041"
+          },
+          {
+            "employer": "BRIGHT VISION TECHNOLOGIES",
+            "fy26_lcas": 2,
+            "median_wage": 92352.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "SUBTLE MEDICAL",
+            "fy26_lcas": 2,
+            "median_wage": 127500.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "JACOBS ENGINEERING GROUP",
+            "fy26_lcas": 2,
+            "median_wage": 100610.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Qualcomm",
+            "fy26_lcas": 2,
+            "median_wage": 132696.0,
+            "modal_soc": "15-1252"
+          },
+          {
+            "employer": "SORENSON COMMUNICATIONS",
+            "fy26_lcas": 2,
+            "median_wage": 140760.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TIAMI LABS",
+            "fy26_lcas": 2,
+            "median_wage": 145000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "VS SOLUTIONS",
+            "fy26_lcas": 1,
+            "median_wage": 96000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "NEXYOM",
+            "fy26_lcas": 1,
+            "median_wage": 173000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "CELER SYSTEMS",
+            "fy26_lcas": 1,
+            "median_wage": 108430.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      }
+    },
+    "US_REMOTE_MULTISTATE": {
+      "pool1": {
+        "fy26_lcas": 3432,
+        "fy26_worker_positions": 17504,
+        "fy26_unique_employers": 8,
+        "fy26_employers_ge5_lcas": 8,
+        "fy22_q4_lcas": 507,
+        "fy24_q4_lcas": 538,
+        "fy26_q4_lcas": 502,
+        "q4_pct_change_22_to_26": -1.0,
+        "fy26_p25_wage": 120000.0,
+        "fy26_median_wage": 157000.0,
+        "fy26_p75_wage": 200000.0,
+        "fy26_p90_wage": 245000.0,
+        "fy26_oews_pct": 93.7,
+        "fy26_private_survey_pct": 6.3,
+        "fy26_reported_l1_pct_of_oews": 14.6,
+        "fy26_reported_l2_pct_of_oews": 41.7,
+        "fy26_multi_worksite_pct": 63.2,
+        "fy26_secondary_entity_pct": 3.8,
+        "soc_breakdown": {
+          "13-2051": 1733,
+          "13-2099": 1039,
+          "13-2054": 579,
+          "15-2021": 34,
+          "19-3011": 20,
+          "15-2051": 8,
+          "15-1252": 8,
+          "15-2031": 8,
+          "15-2099": 1,
+          "15-2041": 1,
+          "41-3031": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 838,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Goldman Sachs",
+            "fy26_lcas": 666,
+            "median_wage": 130000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 664,
+            "median_wage": 160000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Citigroup",
+            "fy26_lcas": 409,
+            "median_wage": 160000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Bank of America",
+            "fy26_lcas": 377,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "BlackRock",
+            "fy26_lcas": 228,
+            "median_wage": 145000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Wells Fargo",
+            "fy26_lcas": 178,
+            "median_wage": 148678.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Fidelity Investments",
+            "fy26_lcas": 72,
+            "median_wage": 124000.0,
+            "modal_soc": "13-2099"
+          }
+        ]
+      },
+      "pool2_tier2a": {
+        "fy26_lcas": 3709,
+        "fy26_worker_positions": 4944,
+        "fy26_unique_employers": 11,
+        "fy26_employers_ge5_lcas": 11,
+        "fy22_q4_lcas": 525,
+        "fy24_q4_lcas": 564,
+        "fy26_q4_lcas": 553,
+        "q4_pct_change_22_to_26": 5.3,
+        "fy26_p25_wage": 112904.0,
+        "fy26_median_wage": 138000.0,
+        "fy26_p75_wage": 165000.0,
+        "fy26_p90_wage": 193400.0,
+        "fy26_oews_pct": 67.7,
+        "fy26_private_survey_pct": 32.3,
+        "fy26_reported_l1_pct_of_oews": 6.4,
+        "fy26_reported_l2_pct_of_oews": 33.5,
+        "fy26_multi_worksite_pct": 73.5,
+        "fy26_secondary_entity_pct": 2.5,
+        "soc_breakdown": {
+          "15-2051": 2579,
+          "13-2054": 395,
+          "15-2031": 268,
+          "15-2041": 139,
+          "15-1221": 95,
+          "13-2041": 82,
+          "13-2099": 59,
+          "15-1252": 52,
+          "15-2011": 40
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Capital One (incl. Discover)",
+            "fy26_lcas": 1692,
+            "median_wage": 115939.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 633,
+            "median_wage": 150000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 498,
+            "median_wage": 160063.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Citigroup",
+            "fy26_lcas": 379,
+            "median_wage": 152225.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Fidelity Investments",
+            "fy26_lcas": 179,
+            "median_wage": 130656.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Visa",
+            "fy26_lcas": 101,
+            "median_wage": 152200.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Bank of America",
+            "fy26_lcas": 71,
+            "median_wage": 152800.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "SoFi",
+            "fy26_lcas": 48,
+            "median_wage": 193425.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "U.S. Bank",
+            "fy26_lcas": 43,
+            "median_wage": 124723.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TransUnion",
+            "fy26_lcas": 42,
+            "median_wage": 105602.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "First Citizens Bank",
+            "fy26_lcas": 23,
+            "median_wage": 135845.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      },
+      "pool2_tier2b": {
+        "fy26_lcas": 2152,
+        "fy26_worker_positions": 6585,
+        "fy26_unique_employers": 8,
+        "fy26_employers_ge5_lcas": 8,
+        "fy22_q4_lcas": 290,
+        "fy24_q4_lcas": 239,
+        "fy26_q4_lcas": 365,
+        "q4_pct_change_22_to_26": 25.9,
+        "fy26_p25_wage": 165000.0,
+        "fy26_median_wage": 184000.0,
+        "fy26_p75_wage": 201132.0,
+        "fy26_p90_wage": 222200.0,
+        "fy26_oews_pct": 73.8,
+        "fy26_private_survey_pct": 26.2,
+        "fy26_reported_l1_pct_of_oews": 8.7,
+        "fy26_reported_l2_pct_of_oews": 49.1,
+        "fy26_multi_worksite_pct": 19.9,
+        "fy26_secondary_entity_pct": 0.0,
+        "soc_breakdown": {
+          "15-1221": 1248,
+          "15-2051": 781,
+          "15-1252": 78,
+          "15-2041": 23,
+          "15-2031": 22
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Amazon",
+            "fy26_lcas": 1532,
+            "median_wage": 180000.0,
+            "modal_soc": "15-1221"
+          },
+          {
+            "employer": "Alphabet (Google)",
+            "fy26_lcas": 321,
+            "median_wage": 200000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PINTEREST",
+            "fy26_lcas": 116,
+            "median_wage": 174304.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "HOME DEPOT MANAGEMENT COMPANY",
+            "fy26_lcas": 46,
+            "median_wage": 137119.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ORACLE AMERICA",
+            "fy26_lcas": 43,
+            "median_wage": 164112.0,
+            "modal_soc": "15-1221"
+          },
+          {
+            "employer": "FEDERAL EXPRESS",
+            "fy26_lcas": 41,
+            "median_wage": 135549.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "IBM",
+            "fy26_lcas": 34,
+            "median_wage": 205028.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TECHDATA SERVICE COMPANY",
+            "fy26_lcas": 19,
+            "median_wage": 118000.0,
+            "modal_soc": "15-2041"
+          }
+        ]
+      },
+      "pool2_combined": {
+        "fy26_lcas": 5863,
+        "fy26_worker_positions": 11540,
+        "fy26_unique_employers": 19,
+        "fy26_employers_ge5_lcas": 19,
+        "fy22_q4_lcas": 815,
+        "fy24_q4_lcas": 803,
+        "fy26_q4_lcas": 918,
+        "q4_pct_change_22_to_26": 12.6,
+        "fy26_p25_wage": 123344.0,
+        "fy26_median_wage": 156831.0,
+        "fy26_p75_wage": 185454.0,
+        "fy26_p90_wage": 210604.0,
+        "fy26_oews_pct": 69.9,
+        "fy26_private_survey_pct": 30.1,
+        "fy26_reported_l1_pct_of_oews": 7.3,
+        "fy26_reported_l2_pct_of_oews": 39.5,
+        "fy26_multi_worksite_pct": 53.8,
+        "fy26_secondary_entity_pct": 1.6,
+        "soc_breakdown": {
+          "15-2051": 3361,
+          "15-1221": 1343,
+          "13-2054": 396,
+          "15-2031": 290,
+          "15-2041": 162,
+          "15-1252": 130,
+          "13-2041": 82,
+          "13-2099": 59,
+          "15-2011": 40
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Capital One (incl. Discover)",
+            "fy26_lcas": 1692,
+            "median_wage": 115939.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Amazon",
+            "fy26_lcas": 1534,
+            "median_wage": 180000.0,
+            "modal_soc": "15-1221"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 633,
+            "median_wage": 150000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 498,
+            "median_wage": 160063.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Citigroup",
+            "fy26_lcas": 379,
+            "median_wage": 152225.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Alphabet (Google)",
+            "fy26_lcas": 321,
+            "median_wage": 200000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Fidelity Investments",
+            "fy26_lcas": 179,
+            "median_wage": 130656.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PINTEREST",
+            "fy26_lcas": 116,
+            "median_wage": 174304.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Visa",
+            "fy26_lcas": 101,
+            "median_wage": 152200.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Bank of America",
+            "fy26_lcas": 71,
+            "median_wage": 152800.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "SoFi",
+            "fy26_lcas": 48,
+            "median_wage": 193425.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "HOME DEPOT MANAGEMENT COMPANY",
+            "fy26_lcas": 46,
+            "median_wage": 137119.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      }
+    },
+    "US_TOTAL": {
+      "pool1": {
+        "fy26_lcas": 9361,
+        "fy26_worker_positions": 24042,
+        "fy26_unique_employers": 1674,
+        "fy26_employers_ge5_lcas": 202,
+        "fy22_q4_lcas": 1288,
+        "fy24_q4_lcas": 1381,
+        "fy26_q4_lcas": 1426,
+        "q4_pct_change_22_to_26": 10.7,
+        "fy26_p25_wage": 120000.0,
+        "fy26_median_wage": 156206.0,
+        "fy26_p75_wage": 200000.0,
+        "fy26_p90_wage": 250000.0,
+        "fy26_oews_pct": 96.0,
+        "fy26_private_survey_pct": 4.0,
+        "fy26_reported_l1_pct_of_oews": 20.2,
+        "fy26_reported_l2_pct_of_oews": 37.0,
+        "fy26_multi_worksite_pct": 53.0,
+        "fy26_secondary_entity_pct": 1.6,
+        "soc_breakdown": {
+          "13-2051": 4899,
+          "13-2099": 2912,
+          "13-2054": 888,
+          "15-2031": 177,
+          "15-2051": 151,
+          "15-2041": 96,
+          "19-3011": 90,
+          "15-1252": 76,
+          "15-2021": 65,
+          "41-3031": 6,
+          "15-2099": 1
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 838,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Goldman Sachs",
+            "fy26_lcas": 666,
+            "median_wage": 130000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 664,
+            "median_wage": 160000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Citigroup",
+            "fy26_lcas": 409,
+            "median_wage": 160000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Bank of America",
+            "fy26_lcas": 377,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Morgan Stanley",
+            "fy26_lcas": 336,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "BlackRock",
+            "fy26_lcas": 228,
+            "median_wage": 145000.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Wells Fargo",
+            "fy26_lcas": 178,
+            "median_wage": 148678.0,
+            "modal_soc": "13-2099"
+          },
+          {
+            "employer": "Barclays",
+            "fy26_lcas": 173,
+            "median_wage": 175000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "UBS",
+            "fy26_lcas": 128,
+            "median_wage": 160000.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Millennium Management",
+            "fy26_lcas": 123,
+            "median_wage": 118248.0,
+            "modal_soc": "13-2051"
+          },
+          {
+            "employer": "Citadel",
+            "fy26_lcas": 111,
+            "median_wage": 150000.0,
+            "modal_soc": "15-2031"
+          }
+        ]
+      },
+      "pool2_tier2a": {
+        "fy26_lcas": 7897,
+        "fy26_worker_positions": 22674,
+        "fy26_unique_employers": 736,
+        "fy26_employers_ge5_lcas": 164,
+        "fy22_q4_lcas": 1055,
+        "fy24_q4_lcas": 1306,
+        "fy26_q4_lcas": 1301,
+        "q4_pct_change_22_to_26": 23.3,
+        "fy26_p25_wage": 109491.0,
+        "fy26_median_wage": 135000.0,
+        "fy26_p75_wage": 164004.0,
+        "fy26_p90_wage": 195000.0,
+        "fy26_oews_pct": 79.7,
+        "fy26_private_survey_pct": 20.2,
+        "fy26_reported_l1_pct_of_oews": 12.5,
+        "fy26_reported_l2_pct_of_oews": 33.7,
+        "fy26_multi_worksite_pct": 66.0,
+        "fy26_secondary_entity_pct": 1.3,
+        "soc_breakdown": {
+          "15-2051": 4805,
+          "13-2054": 990,
+          "15-2031": 788,
+          "15-2041": 378,
+          "13-2041": 297,
+          "13-2099": 205,
+          "15-1252": 148,
+          "15-2011": 142,
+          "15-1221": 122,
+          "13-2053": 22
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Capital One (incl. Discover)",
+            "fy26_lcas": 1692,
+            "median_wage": 115939.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 633,
+            "median_wage": 150000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 498,
+            "median_wage": 160063.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Goldman Sachs",
+            "fy26_lcas": 449,
+            "median_wage": 98500.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Citigroup",
+            "fy26_lcas": 379,
+            "median_wage": 152225.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Intuit",
+            "fy26_lcas": 229,
+            "median_wage": 174783.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "Fidelity Investments",
+            "fy26_lcas": 179,
+            "median_wage": 130656.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PayPal",
+            "fy26_lcas": 126,
+            "median_wage": 180948.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Barclays",
+            "fy26_lcas": 118,
+            "median_wage": 150000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Morgan Stanley",
+            "fy26_lcas": 105,
+            "median_wage": 153000.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Visa",
+            "fy26_lcas": 101,
+            "median_wage": 152200.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "NAVY FEDERAL CREDIT UNION",
+            "fy26_lcas": 83,
+            "median_wage": 134338.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      },
+      "pool2_tier2b": {
+        "fy26_lcas": 12700,
+        "fy26_worker_positions": 31936,
+        "fy26_unique_employers": 4005,
+        "fy26_employers_ge5_lcas": 338,
+        "fy22_q4_lcas": 1402,
+        "fy24_q4_lcas": 1631,
+        "fy26_q4_lcas": 2305,
+        "q4_pct_change_22_to_26": 64.4,
+        "fy26_p25_wage": 114000.0,
+        "fy26_median_wage": 150523.0,
+        "fy26_p75_wage": 190000.0,
+        "fy26_p90_wage": 226100.0,
+        "fy26_oews_pct": 89.8,
+        "fy26_private_survey_pct": 10.0,
+        "fy26_reported_l1_pct_of_oews": 17.5,
+        "fy26_reported_l2_pct_of_oews": 40.0,
+        "fy26_multi_worksite_pct": 39.8,
+        "fy26_secondary_entity_pct": 8.4,
+        "soc_breakdown": {
+          "15-2051": 7558,
+          "15-1252": 1977,
+          "15-1221": 1672,
+          "15-2041": 749,
+          "15-2031": 744
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Amazon",
+            "fy26_lcas": 1532,
+            "median_wage": 180000.0,
+            "modal_soc": "15-1221"
+          },
+          {
+            "employer": "Meta Platforms",
+            "fy26_lcas": 378,
+            "median_wage": 204872.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Alphabet (Google)",
+            "fy26_lcas": 321,
+            "median_wage": 200000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "WAL-MART ASSOCIATES",
+            "fy26_lcas": 280,
+            "median_wage": 172170.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ADOBE",
+            "fy26_lcas": 210,
+            "median_wage": 189370.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Apple",
+            "fy26_lcas": 139,
+            "median_wage": 174826.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "ByteDance (TikTok)",
+            "fy26_lcas": 129,
+            "median_wage": 258000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "PINTEREST",
+            "fy26_lcas": 116,
+            "median_wage": 174304.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TT COMMERCE & GLOBAL SERVICES",
+            "fy26_lcas": 109,
+            "median_wage": 215000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "BOSTON CONSULTING GROUP",
+            "fy26_lcas": 108,
+            "median_wage": 160000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "TIKTOK USDS JOINT VENTURE",
+            "fy26_lcas": 80,
+            "median_wage": 203400.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "DoorDash",
+            "fy26_lcas": 77,
+            "median_wage": 178800.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      },
+      "pool2_combined": {
+        "fy26_lcas": 20597,
+        "fy26_worker_positions": 54610,
+        "fy26_unique_employers": 4691,
+        "fy26_employers_ge5_lcas": 501,
+        "fy22_q4_lcas": 2457,
+        "fy24_q4_lcas": 2937,
+        "fy26_q4_lcas": 3606,
+        "q4_pct_change_22_to_26": 46.8,
+        "fy26_p25_wage": 111925.0,
+        "fy26_median_wage": 143000.0,
+        "fy26_p75_wage": 180000.0,
+        "fy26_p90_wage": 216639.0,
+        "fy26_oews_pct": 86.0,
+        "fy26_private_survey_pct": 13.9,
+        "fy26_reported_l1_pct_of_oews": 15.7,
+        "fy26_reported_l2_pct_of_oews": 37.8,
+        "fy26_multi_worksite_pct": 49.9,
+        "fy26_secondary_entity_pct": 5.7,
+        "soc_breakdown": {
+          "15-2051": 12363,
+          "15-1252": 2125,
+          "15-1221": 1794,
+          "15-2031": 1532,
+          "15-2041": 1127,
+          "13-2054": 990,
+          "13-2041": 297,
+          "13-2099": 205,
+          "15-2011": 142,
+          "13-2053": 22
+        },
+        "existing_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "new_rule_offer_level_counts": {
+          "Below_I": 0,
+          "I": 0,
+          "II": 0,
+          "III": 0,
+          "IV": 0,
+          "Unavailable": 0
+        },
+        "top_employers": [
+          {
+            "employer": "Capital One (incl. Discover)",
+            "fy26_lcas": 1692,
+            "median_wage": 115939.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Amazon",
+            "fy26_lcas": 1534,
+            "median_wage": 180000.0,
+            "modal_soc": "15-1221"
+          },
+          {
+            "employer": "JPMorgan Chase",
+            "fy26_lcas": 633,
+            "median_wage": 150000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Ernst & Young (EY)",
+            "fy26_lcas": 498,
+            "median_wage": 160063.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Goldman Sachs",
+            "fy26_lcas": 449,
+            "median_wage": 98500.0,
+            "modal_soc": "13-2054"
+          },
+          {
+            "employer": "Citigroup",
+            "fy26_lcas": 379,
+            "median_wage": 152225.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Meta Platforms",
+            "fy26_lcas": 378,
+            "median_wage": 204872.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Alphabet (Google)",
+            "fy26_lcas": 321,
+            "median_wage": 200000.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "WAL-MART ASSOCIATES",
+            "fy26_lcas": 280,
+            "median_wage": 172170.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Intuit",
+            "fy26_lcas": 229,
+            "median_wage": 174783.0,
+            "modal_soc": "15-2031"
+          },
+          {
+            "employer": "ADOBE",
+            "fy26_lcas": 210,
+            "median_wage": 189370.0,
+            "modal_soc": "15-2051"
+          },
+          {
+            "employer": "Fidelity Investments",
+            "fy26_lcas": 179,
+            "median_wage": 130656.0,
+            "modal_soc": "15-2051"
+          }
+        ]
+      }
+    },
+    "SF_Oakland_41860": {
+      "pool1_fy26": 496,
+      "pool2a_fy26": 312,
+      "pool2b_fy26": 1400
+    },
+    "San_Jose_41940": {
+      "pool1_fy26": 89,
+      "pool2a_fy26": 342,
+      "pool2b_fy26": 2027
+    },
+    "Denver_19740": {
+      "pool1_fy26": 32,
+      "pool2a_fy26": 28,
+      "pool2b_fy26": 62
+    },
+    "Boulder_14500": {
+      "pool1_fy26": 1,
+      "pool2a_fy26": 2,
+      "pool2b_fy26": 15
+    }
+  }
+}
